@@ -1,0 +1,5159 @@
+{
+  "sha256": "494f0599aa61a7fa97eea7d5d7ab6cd14ddf05866a0bfb0c709a2d75ddfcb58c",
+  "navigation": {
+    "offset": 5150766,
+    "anchor": "Give Feedback",
+    "key": "nav.feedback",
+    "labels": {
+      "General": "nav.general",
+      "Appearance": "nav.appearance",
+      "Shortcuts": "nav.shortcuts",
+      "Notifications": "nav.notifications",
+      "Models": "nav.models",
+      "Browser": "nav.browser",
+      "Customizations": "nav.customizations",
+      "Agents": "nav.agents",
+      "Environments": "nav.environments",
+      "Developer": "nav.developer",
+      "Running": "nav.running"
+    }
+  },
+  "strings": [
+    {
+      "key": "nav.settings",
+      "source": "Settings",
+      "offsets": [
+        5829965
+      ]
+    },
+    {
+      "key": "nav.workspaces",
+      "source": "Workspaces",
+      "offsets": [
+        5830310
+      ]
+    },
+    {
+      "key": "nav.projects",
+      "source": "Projects",
+      "offsets": [
+        5830689
+      ]
+    },
+    {
+      "key": "nav.showLess",
+      "source": "Show Less",
+      "offsets": [
+        5831083
+      ]
+    },
+    {
+      "key": "nav.showAll",
+      "source": "Show All",
+      "offsets": [
+        5831095
+      ]
+    },
+    {
+      "key": "nav.noProject",
+      "source": "Not in Project",
+      "offsets": [
+        5831284
+      ]
+    },
+    {
+      "key": "nav.conversations",
+      "source": "Conversations",
+      "offsets": [
+        5831386
+      ],
+      "addLabel": true
+    },
+    {
+      "key": "nav.application",
+      "source": "Application",
+      "offsets": [
+        5150358
+      ]
+    },
+    {
+      "key": "nav.account",
+      "source": "Account",
+      "offsets": [
+        5829575
+      ]
+    },
+    {
+      "key": "nav.general",
+      "source": "General",
+      "offsets": [
+        5666872
+      ]
+    },
+    {
+      "key": "general.description",
+      "source": "Configure agent execution, queued message delivery, and permissions.",
+      "offsets": [
+        5666894
+      ]
+    },
+    {
+      "key": "general.interfaceLayout",
+      "source": "Interface Layout",
+      "offsets": [
+        5667042,
+        5620323
+      ]
+    },
+    {
+      "key": "general.defaultLayout",
+      "source": "Default",
+      "offsets": [
+        1940180
+      ]
+    },
+    {
+      "key": "general.defaultLayoutDescription",
+      "source": "The full developer experience.",
+      "offsets": [
+        1940202
+      ]
+    },
+    {
+      "key": "general.nonDeveloperLayoutDescription",
+      "source": "Project 4K interface without developer tooling.",
+      "offsets": [
+        1940114
+      ]
+    },
+    {
+      "key": "input.title",
+      "source": "Input Box",
+      "offsets": [
+        5132888
+      ]
+    },
+    {
+      "key": "input.queuedMessages",
+      "source": "Queued messages",
+      "offsets": [
+        5135089
+      ]
+    },
+    {
+      "key": "input.queuedDescription",
+      "source": "Configure when follow-up messages are sent.",
+      "offsets": [
+        5135119
+      ]
+    },
+    {
+      "key": "input.sendImmediately",
+      "source": "Send Immediately",
+      "offsets": [
+        5135486
+      ]
+    },
+    {
+      "key": "input.queue",
+      "source": "Queue",
+      "offsets": [
+        5135520
+      ]
+    },
+    {
+      "key": "input.interruptDescription",
+      "source": "Interrupt the agent and send immediately.",
+      "offsets": [
+        5135624
+      ]
+    },
+    {
+      "key": "input.queueDescription",
+      "source": "Queue until after the current turn.",
+      "offsets": [
+        5135682
+      ]
+    },
+    {
+      "key": "input.enterToSend",
+      "source": "Enter to send",
+      "offsets": [
+        5135819
+      ]
+    },
+    {
+      "key": "input.enterToSendDescription",
+      "source": "Send messages with the keyboard's Enter key instead of starting a new line.",
+      "offsets": [
+        5135847
+      ]
+    },
+    {
+      "key": "input.sendMessage",
+      "source": "Send message",
+      "offsets": [
+        5136017
+      ]
+    },
+    {
+      "key": "input.sendDescription",
+      "source": "Choose which key sends a message in the chat composer.",
+      "offsets": [
+        5136044
+      ]
+    },
+    {
+      "key": "input.cmdEnter",
+      "source": "Press Cmd+Enter to send, Enter for a new line.",
+      "offsets": [
+        5136379
+      ]
+    },
+    {
+      "key": "input.ctrlEnter",
+      "source": "Press Ctrl+Enter to send, Enter for a new line.",
+      "offsets": [
+        5136428
+      ]
+    },
+    {
+      "key": "input.shiftEnter",
+      "source": "Press Enter to send, Shift+Enter for a new line.",
+      "offsets": [
+        5136492
+      ]
+    },
+    {
+      "key": "input.shortcuts",
+      "source": "Keyboard shortcuts",
+      "offsets": [
+        5379985
+      ]
+    },
+    {
+      "key": "voice.systemDefault",
+      "source": "System default",
+      "offsets": [
+        5611489
+      ]
+    },
+    {
+      "key": "voice.voice",
+      "source": "Voice",
+      "offsets": [
+        5612347
+      ]
+    },
+    {
+      "key": "voice.description",
+      "source": "The voice used in Voice mode. Powered by Gemini Live.",
+      "offsets": [
+        5612401
+      ]
+    },
+    {
+      "key": "voice.notSet",
+      "source": "Not set",
+      "offsets": [
+        5612628
+      ]
+    },
+    {
+      "key": "voice.change",
+      "source": "Change",
+      "offsets": [
+        5612749
+      ]
+    },
+    {
+      "key": "voice.microphone",
+      "source": "Microphone",
+      "offsets": [
+        5613265
+      ]
+    },
+    {
+      "key": "voice.microphoneDescription",
+      "source": "Input device for voice mode and dictation.",
+      "offsets": [
+        5613290
+      ]
+    },
+    {
+      "key": "voice.dictationLanguages",
+      "source": "Dictation languages",
+      "offsets": [
+        5614449
+      ]
+    },
+    {
+      "key": "voice.dictationDescription",
+      "source": "Constrain voice dictation to selected languages in priority order. Leave empty to auto-detect.",
+      "offsets": [
+        5614751
+      ]
+    },
+    {
+      "key": "voice.resetToAuto",
+      "source": "Reset to auto",
+      "offsets": [
+        5615011
+      ]
+    },
+    {
+      "key": "voice.volume",
+      "source": "Volume",
+      "offsets": [
+        5617704
+      ]
+    },
+    {
+      "key": "voice.volumeDescription",
+      "source": "How loud Antigravity's voice is.",
+      "offsets": [
+        5617757
+      ]
+    },
+    {
+      "key": "voice.volumeLabel",
+      "source": "Voice volume",
+      "offsets": [
+        5617903
+      ]
+    },
+    {
+      "key": "voice.mode",
+      "source": "Voice mode",
+      "offsets": [
+        5619053
+      ]
+    },
+    {
+      "key": "preset.review",
+      "source": "Request Review",
+      "offsets": [
+        3838162
+      ]
+    },
+    {
+      "key": "preset.reviewDescription",
+      "source": "Every command requires approval.",
+      "offsets": [
+        3838191
+      ]
+    },
+    {
+      "key": "preset.default",
+      "source": "Default",
+      "offsets": [
+        3838454
+      ]
+    },
+    {
+      "key": "preset.defaultDescription",
+      "source": "Ask before sensitive operations.",
+      "offsets": [
+        3838476
+      ]
+    },
+    {
+      "key": "preset.auto",
+      "source": "Auto",
+      "offsets": [
+        3838743
+      ]
+    },
+    {
+      "key": "preset.autoDescription",
+      "source": "Automatically decide if commands run.",
+      "offsets": [
+        3838762
+      ]
+    },
+    {
+      "key": "preset.turbo",
+      "source": "Turbo",
+      "offsets": [
+        3839017,
+        5659796
+      ]
+    },
+    {
+      "key": "preset.turboDescription",
+      "source": "Run all commands without restrictions.",
+      "offsets": [
+        3839037
+      ]
+    },
+    {
+      "key": "permissions.actions",
+      "source": "Controls the actions the agent can take.",
+      "offsets": [
+        5647869
+      ]
+    },
+    {
+      "key": "permissions.alsoIncludes",
+      "source": "Also includes",
+      "offsets": [
+        5647999
+      ]
+    },
+    {
+      "key": "permissions.global",
+      "source": "Global Permissions",
+      "offsets": [
+        5648120,
+        5657473,
+        5658691,
+        5662280
+      ]
+    },
+    {
+      "key": "common.learnMore",
+      "source": "Learn more",
+      "offsets": [
+        5648416,
+        5658622,
+        5659128,
+        5662720
+      ]
+    },
+    {
+      "key": "permissions.fileReads",
+      "source": "File reads",
+      "offsets": [
+        5648758
+      ]
+    },
+    {
+      "key": "permissions.fileReadsDescription",
+      "source": "Allow/deny agent read access to specific files or directories.",
+      "offsets": [
+        5648783
+      ]
+    },
+    {
+      "key": "permissions.fileWrites",
+      "source": "File writes",
+      "offsets": [
+        5649072
+      ]
+    },
+    {
+      "key": "permissions.fileWritesDescription",
+      "source": "Allow/deny agent write access to specific files or directories.",
+      "offsets": [
+        5649098
+      ]
+    },
+    {
+      "key": "permissions.readUrls",
+      "source": "Read URLs",
+      "offsets": [
+        5649376,
+        5649538
+      ]
+    },
+    {
+      "key": "permissions.readUrlsDescription",
+      "source": "Allow/deny agent read access to specific URLs or domains.",
+      "offsets": [
+        5649400
+      ]
+    },
+    {
+      "key": "permissions.commands",
+      "source": "Terminal commands",
+      "offsets": [
+        5649676,
+        5651063
+      ]
+    },
+    {
+      "key": "permissions.commandsAllowDeny",
+      "source": "Allow/deny specific terminal commands.",
+      "offsets": [
+        5649709
+      ]
+    },
+    {
+      "key": "permissions.commandDescription",
+      "source": "Configure allowed terminal commands.",
+      "offsets": [
+        5651116
+      ]
+    },
+    {
+      "key": "permissions.fileRules",
+      "source": "File access rules",
+      "offsets": [
+        5650541
+      ]
+    },
+    {
+      "key": "permissions.fileRulesDescription",
+      "source": "Configure allowed and denied paths for file reads and writes.",
+      "offsets": [
+        5650594
+      ]
+    },
+    {
+      "key": "permissions.networkRules",
+      "source": "Network access rules",
+      "offsets": [
+        5650787
+      ]
+    },
+    {
+      "key": "permissions.networkRulesDescription",
+      "source": "Configure allowed and denied URLs for reading.",
+      "offsets": [
+        5650843
+      ]
+    },
+    {
+      "key": "permissions.tools",
+      "source": "Tool permissions",
+      "offsets": [
+        5652511
+      ]
+    },
+    {
+      "key": "permissions.toolsDescription",
+      "source": "Modify permissions for file, terminal, and MCP tools.",
+      "offsets": [
+        5652237
+      ]
+    },
+    {
+      "key": "permissions.toolsDescriptionNoMcp",
+      "source": "Modify permissions for file and terminal tools.",
+      "offsets": [
+        5652293
+      ]
+    },
+    {
+      "key": "permissions.tools",
+      "source": "Tool Permissions",
+      "offsets": [
+        5652862
+      ]
+    },
+    {
+      "key": "permissions.network",
+      "source": "Network Permissions",
+      "offsets": [
+        5649516,
+        5653156,
+        5660840
+      ]
+    },
+    {
+      "key": "permissions.files",
+      "source": "File Permissions",
+      "offsets": [
+        5648904,
+        5649221,
+        5653032
+      ]
+    },
+    {
+      "key": "permissions.commands",
+      "source": "Terminal Commands",
+      "offsets": [
+        5649839,
+        5653288
+      ]
+    },
+    {
+      "key": "permissions.unsandboxed",
+      "source": "Commands outside sandbox",
+      "offsets": [
+        5649978,
+        5651287
+      ]
+    },
+    {
+      "key": "permissions.unsandboxed",
+      "source": "Commands Outside Sandbox",
+      "offsets": [
+        5650164,
+        5653417
+      ]
+    },
+    {
+      "key": "permissions.unsandboxedDescription",
+      "source": "Configure allowed commands outside the sandbox.",
+      "offsets": [
+        5651347
+      ]
+    },
+    {
+      "key": "permissions.mcp",
+      "source": "MCP tools",
+      "offsets": [
+        5650276,
+        5651532
+      ]
+    },
+    {
+      "key": "permissions.mcp",
+      "source": "MCP Tools",
+      "offsets": [
+        5650440,
+        5653549
+      ]
+    },
+    {
+      "key": "permissions.mcpDescription",
+      "source": "Configure external tools via Model Context Protocol.",
+      "offsets": [
+        5651577
+      ]
+    },
+    {
+      "key": "permissions.plugins",
+      "source": "Plugin permissions",
+      "offsets": [
+        5651799,
+        5653666
+      ]
+    },
+    {
+      "key": "permissions.pluginsDescription",
+      "source": "Changes plugins can make without asking.",
+      "offsets": [
+        5651853
+      ]
+    },
+    {
+      "key": "common.open",
+      "source": "Open",
+      "offsets": [
+        5650748,
+        5650984,
+        5651248,
+        5651493,
+        5651720,
+        5651988,
+        5652175,
+        5652656
+      ]
+    },
+    {
+      "key": "permissions.description",
+      "source": "Configure global allowed and denied resource permissions.",
+      "offsets": [
+        5658820,
+        5662412
+      ]
+    },
+    {
+      "key": "permissions.localRemoteDescription",
+      "source": "Configure what the agent can do in local and remote conversations.",
+      "offsets": [
+        5658751,
+        5662343
+      ]
+    },
+    {
+      "key": "permissions.preset",
+      "source": "Permission preset",
+      "offsets": [
+        5659235,
+        5661256
+      ]
+    },
+    {
+      "key": "permissions.securityPreset",
+      "source": "Security preset",
+      "offsets": [
+        5657580
+      ]
+    },
+    {
+      "key": "permissions.agentSettings",
+      "source": "Agent Settings",
+      "offsets": [
+        5657494
+      ]
+    },
+    {
+      "key": "permissions.local",
+      "source": "Local Permissions",
+      "offsets": [
+        5661860
+      ]
+    },
+    {
+      "key": "permissions.details",
+      "source": "Permission Details",
+      "offsets": [
+        5662030,
+        5662111
+      ]
+    },
+    {
+      "key": "permissions.settings",
+      "source": "Permission Settings",
+      "offsets": [
+        5661149
+      ]
+    },
+    {
+      "key": "permissions.terminalTooling",
+      "source": "Terminal & Tooling Permissions",
+      "offsets": [
+        5660922
+      ]
+    },
+    {
+      "key": "permissions.thisComputer",
+      "source": "This computer",
+      "offsets": [
+        5659219
+      ]
+    },
+    {
+      "key": "permissions.remote",
+      "source": "Remote",
+      "offsets": [
+        5659635
+      ]
+    },
+    {
+      "key": "permissions.remoteDescription",
+      "source": "Controls permissions for remote conversations.",
+      "offsets": [
+        5659656
+      ]
+    },
+    {
+      "key": "permissions.advanced",
+      "source": "Advanced",
+      "offsets": [
+        5660468
+      ]
+    },
+    {
+      "key": "permissions.customDescription",
+      "source": "Manually customize individual settings.",
+      "offsets": [
+        5658070
+      ]
+    },
+    {
+      "key": "permissions.title",
+      "source": "Permissions",
+      "offsets": [
+        5658677,
+        5662266
+      ]
+    },
+    {
+      "key": "common.back",
+      "source": "Back",
+      "offsets": [
+        5149554,
+        5149659
+      ]
+    },
+    {
+      "key": "settings.general",
+      "source": "General",
+      "offsets": [
+        5132860,
+        5133645,
+        5134144,
+        5134334
+      ]
+    },
+    {
+      "key": "settings.terminal",
+      "source": "Terminal",
+      "offsets": [
+        5132707,
+        5132995
+      ]
+    },
+    {
+      "key": "settings.workspaces",
+      "source": "Workspaces",
+      "offsets": [
+        5133057
+      ]
+    },
+    {
+      "key": "settings.accessibility",
+      "source": "Accessibility",
+      "offsets": [
+        5132769
+      ]
+    },
+    {
+      "key": "settings.sound",
+      "source": "Sound",
+      "offsets": [
+        5134211
+      ]
+    },
+    {
+      "key": "settings.builtInBrowser",
+      "source": "Built-in Browser",
+      "offsets": [
+        5133395
+      ]
+    },
+    {
+      "key": "settings.browserSubagent",
+      "source": "Browser Subagent",
+      "offsets": [
+        5133512
+      ]
+    },
+    {
+      "key": "settings.modelCredits",
+      "source": "Model Credits",
+      "offsets": [
+        5133728
+      ]
+    },
+    {
+      "key": "settings.defaultCustomizations",
+      "source": "Default Customizations",
+      "offsets": [
+        5133810
+      ]
+    },
+    {
+      "key": "settings.globalSkills",
+      "source": "Customize Global Skills",
+      "offsets": [
+        5133891
+      ]
+    },
+    {
+      "key": "settings.customAgents",
+      "source": "Custom Agents",
+      "offsets": [
+        5133971
+      ]
+    },
+    {
+      "key": "settings.mcpServers",
+      "source": "MCP Servers",
+      "offsets": [
+        5134048
+      ]
+    },
+    {
+      "key": "settings.labs",
+      "source": "Labs",
+      "offsets": [
+        5133321
+      ]
+    },
+    {
+      "key": "application.preventSleep",
+      "source": "Prevent sleep",
+      "offsets": [
+        5143487
+      ]
+    },
+    {
+      "key": "application.preventSleepDescription",
+      "source": "Prevent the computer from sleeping while the app is running.",
+      "offsets": [
+        5143515
+      ]
+    },
+    {
+      "key": "application.background",
+      "source": "Keep in menu bar",
+      "offsets": [
+        5143661
+      ]
+    },
+    {
+      "key": "application.backgroundDescription",
+      "source": "Keep the app accessible from the menu bar and running in the background when all windows are closed.",
+      "offsets": [
+        5143692
+      ]
+    },
+    {
+      "key": "application.autoUpdates",
+      "source": "Automatic check for updates",
+      "offsets": [
+        5143882
+      ]
+    },
+    {
+      "key": "application.autoUpdatesDescription",
+      "source": "Automatically prompt you to restart the app when a new update is available. When disabled, you can check for updates manually from the app menu.",
+      "offsets": [
+        5143925
+      ]
+    },
+    {
+      "key": "application.remoteControlEnable",
+      "source": "Enable Remote Control",
+      "offsets": [
+        5144164
+      ]
+    },
+    {
+      "key": "application.remoteManageConversations",
+      "source": "Manage your conversations from the companion website.",
+      "offsets": [
+        5144200
+      ]
+    },
+    {
+      "key": "application.nickname",
+      "source": "Nickname",
+      "offsets": [
+        5144349
+      ]
+    },
+    {
+      "key": "application.version",
+      "source": "Version",
+      "offsets": [
+        5227947
+      ]
+    },
+    {
+      "key": "application.appVersion",
+      "source": "App version",
+      "offsets": [
+        5228008
+      ]
+    },
+    {
+      "key": "application.notifications",
+      "source": "Notifications",
+      "offsets": [
+        5228175
+      ]
+    },
+    {
+      "key": "application.notificationSettings",
+      "source": "Notification settings",
+      "offsets": [
+        5228579
+      ]
+    },
+    {
+      "key": "application.notificationDescription",
+      "source": "To modify notification settings, open your operating system's system preferences.",
+      "offsets": [
+        5228678
+      ]
+    },
+    {
+      "key": "application.openSystemSettings",
+      "source": "Open System Preferences",
+      "offsets": [
+        5228825
+      ]
+    },
+    {
+      "key": "application.remoteControl",
+      "source": "Remote Control",
+      "offsets": [
+        5321196
+      ]
+    },
+    {
+      "key": "application.remoteControlEnable",
+      "source": "Enable Remote Control",
+      "offsets": [
+        5321480
+      ]
+    },
+    {
+      "key": "application.remoteControlDescription",
+      "source": "Work with local agents from another device.",
+      "offsets": [
+        5321516
+      ]
+    },
+    {
+      "key": "application.remoteControlLocalOnly",
+      "source": "These settings can only be changed on the computer running the app, not from a remote session.",
+      "offsets": [
+        5321330
+      ]
+    },
+    {
+      "key": "application.deviceName",
+      "source": "Device name",
+      "offsets": [
+        5321864,
+        5323088
+      ]
+    },
+    {
+      "key": "application.devicePlaceholder",
+      "source": "Enter device name...",
+      "offsets": [
+        5321905,
+        5323216
+      ]
+    },
+    {
+      "key": "application.deviceReconnect",
+      "source": "A label for this computer when you connect from another device. Changing it reconnects.",
+      "offsets": [
+        5323114
+      ]
+    },
+    {
+      "key": "application.openRemoteControl",
+      "source": "Open in Remote Control",
+      "offsets": [
+        5323341
+      ]
+    },
+    {
+      "key": "application.remoteQrCode",
+      "source": "Continue your work from another device with Remote Control. Scan the QR code or open the link below.",
+      "offsets": [
+        5323378
+      ]
+    },
+    {
+      "key": "application.copyLink",
+      "source": "Copy link",
+      "offsets": [
+        5319865,
+        5319894
+      ]
+    },
+    {
+      "key": "application.copied",
+      "source": "Copied",
+      "offsets": [
+        5319856,
+        5319885
+      ]
+    },
+    {
+      "key": "application.wsl",
+      "source": "Windows Subsystem for Linux",
+      "offsets": [
+        5324031
+      ]
+    },
+    {
+      "key": "application.wslDescription",
+      "source": "Run the app against a Linux environment. Connecting relaunches the app into the selected WSL distro.",
+      "offsets": [
+        5324129
+      ]
+    },
+    {
+      "key": "application.wslConnect",
+      "source": "Connect",
+      "offsets": [
+        5324542
+      ]
+    },
+    {
+      "key": "application.wslConnected",
+      "source": "Connected",
+      "offsets": [
+        5324353,
+        5324530
+      ]
+    },
+    {
+      "key": "application.localWindows",
+      "source": "Local Windows environment",
+      "offsets": [
+        5324724,
+        5324976
+      ]
+    },
+    {
+      "key": "application.localWindowsDescription",
+      "source": "The app is currently connected to a WSL distro. Reopening locally relaunches it directly on Windows.",
+      "offsets": [
+        5324821
+      ]
+    },
+    {
+      "key": "application.wslReopenLocally",
+      "source": "Reopen Locally",
+      "offsets": [
+        5325142
+      ]
+    },
+    {
+      "key": "application.title",
+      "source": "Application",
+      "offsets": [
+        5382351
+      ]
+    },
+    {
+      "key": "application.advanced",
+      "source": "Advanced Settings",
+      "offsets": [
+        5382578
+      ]
+    },
+    {
+      "key": "application.description",
+      "source": "`Manage ${b} app settings.`",
+      "offsets": [
+        5382377
+      ],
+      "format": {
+        "product": "b"
+      }
+    },
+    {
+      "key": "appearance.title",
+      "source": "Appearance",
+      "offsets": [
+        5382937,
+        5383052
+      ]
+    },
+    {
+      "key": "appearance.description",
+      "source": "Configure the agent's visual theme and display preferences.",
+      "offsets": [
+        5382962
+      ]
+    },
+    {
+      "key": "appearance.conversationSteps",
+      "source": "Conversation steps",
+      "offsets": [
+        5139174
+      ]
+    },
+    {
+      "key": "appearance.conversationStepsDescription",
+      "source": "Choose how much detail is shown during a conversation.",
+      "offsets": [
+        5139207
+      ]
+    },
+    {
+      "key": "appearance.contextMenus",
+      "source": "Custom context menus",
+      "offsets": [
+        5139433
+      ]
+    },
+    {
+      "key": "appearance.contextMenusDescription",
+      "source": "Replace the default browser right-click menu with quick actions.",
+      "offsets": [
+        5139468
+      ]
+    },
+    {
+      "key": "appearance.screenReader",
+      "source": "Screen reader mode",
+      "offsets": [
+        5139626
+      ]
+    },
+    {
+      "key": "appearance.screenReaderDescription",
+      "source": "Optimize the interface and terminal output for screen readers.",
+      "offsets": [
+        5139659
+      ]
+    },
+    {
+      "key": "appearance.conversationWidth",
+      "source": "Conversation width",
+      "offsets": [
+        5139817
+      ]
+    },
+    {
+      "key": "appearance.conversationWidthDescription",
+      "source": "Configure the maximum width of the conversation panel.",
+      "offsets": [
+        5139850
+      ]
+    },
+    {
+      "key": "appearance.terminalPlacement",
+      "source": "Terminal placement",
+      "offsets": [
+        5140147
+      ]
+    },
+    {
+      "key": "appearance.terminalPlacementDescription",
+      "source": "Choose where terminal sessions appear.",
+      "offsets": [
+        5140180
+      ]
+    },
+    {
+      "key": "appearance.artifactWidth",
+      "source": "Markdown artifact width",
+      "offsets": [
+        5140455
+      ]
+    },
+    {
+      "key": "appearance.artifactWidthDescription",
+      "source": "Configure the default width of markdown artifacts.",
+      "offsets": [
+        5140493
+      ]
+    },
+    {
+      "key": "appearance.contextIndicator",
+      "source": "Context and quota indicator",
+      "offsets": [
+        5140774
+      ]
+    },
+    {
+      "key": "appearance.contextIndicatorDescription",
+      "source": "Show how full the context window is next to the send button. Click it for a breakdown and to see your model quota.",
+      "offsets": [
+        5140816
+      ]
+    },
+    {
+      "key": "appearance.narrow",
+      "source": "Narrow",
+      "offsets": [
+        5140001
+      ]
+    },
+    {
+      "key": "appearance.wide",
+      "source": "Wide",
+      "offsets": [
+        5140023,
+        5140638
+      ]
+    },
+    {
+      "key": "appearance.fill",
+      "source": "Fill",
+      "offsets": [
+        5140043,
+        5140658
+      ]
+    },
+    {
+      "key": "appearance.default",
+      "source": "Default",
+      "offsets": [
+        5139344,
+        5140064,
+        5140679
+      ]
+    },
+    {
+      "key": "appearance.sidePanel",
+      "source": "Side Panel",
+      "offsets": [
+        5140373
+      ]
+    },
+    {
+      "key": "appearance.bottomPanel",
+      "source": "Bottom Panel",
+      "offsets": [
+        5140344
+      ]
+    },
+    {
+      "key": "appearance.contrastStrong",
+      "source": "Strong",
+      "offsets": [
+        12022749
+      ]
+    },
+    {
+      "key": "appearance.default",
+      "source": "Default",
+      "offsets": [
+        12022772
+      ]
+    },
+    {
+      "key": "appearance.light",
+      "source": "Light",
+      "offsets": [
+        12022815
+      ]
+    },
+    {
+      "key": "appearance.dark",
+      "source": "Dark",
+      "offsets": [
+        12022836
+      ]
+    },
+    {
+      "key": "appearance.system",
+      "source": "System",
+      "offsets": [
+        12022857
+      ]
+    },
+    {
+      "key": "appearance.title",
+      "source": "Appearance",
+      "offsets": [
+        12023654
+      ]
+    },
+    {
+      "key": "appearance.theme",
+      "source": "Theme",
+      "offsets": [
+        12023735
+      ]
+    },
+    {
+      "key": "appearance.contrast",
+      "source": "Contrast",
+      "offsets": [
+        12023897
+      ]
+    },
+    {
+      "key": "appearance.font",
+      "source": "Font",
+      "offsets": [
+        12024045
+      ]
+    },
+    {
+      "key": "appearance.fontSize",
+      "source": "Font size",
+      "offsets": [
+        12024172
+      ]
+    },
+    {
+      "key": "appearance.mobileFontSize",
+      "source": "Appears larger on mobile",
+      "offsets": [
+        12024198
+      ]
+    },
+    {
+      "key": "appearance.lightTheme",
+      "source": "Light Theme",
+      "offsets": [
+        12024338
+      ]
+    },
+    {
+      "key": "appearance.darkTheme",
+      "source": "Dark Theme",
+      "offsets": [
+        12024503
+      ]
+    },
+    {
+      "key": "shortcuts.title",
+      "source": "Shortcuts",
+      "offsets": [
+        5540298
+      ]
+    },
+    {
+      "key": "shortcuts.description",
+      "source": "Keyboard shortcuts for quick navigation and control.",
+      "offsets": [
+        5540322
+      ]
+    },
+    {
+      "key": "shortcuts.reset",
+      "source": "Reset All to Defaults",
+      "offsets": [
+        5540662
+      ]
+    },
+    {
+      "key": "shortcuts.resetLabel",
+      "source": "Reset all shortcuts to defaults",
+      "offsets": [
+        5540699
+      ]
+    },
+    {
+      "key": "shortcuts.empty",
+      "source": "No keyboard shortcuts found matching your filter.",
+      "offsets": [
+        5541122
+      ]
+    },
+    {
+      "key": "shortcuts.searchPlaceholder",
+      "source": "Search shortcuts...",
+      "offsets": [
+        5388375
+      ]
+    },
+    {
+      "key": "shortcuts.searchLabel",
+      "source": "Search shortcuts",
+      "offsets": [
+        5388409
+      ]
+    },
+    {
+      "key": "shortcuts.add",
+      "source": "Add Shortcut",
+      "offsets": [
+        5528652
+      ]
+    },
+    {
+      "key": "notifications.volume",
+      "source": "Volume",
+      "offsets": [
+        5135000
+      ]
+    },
+    {
+      "key": "notifications.sounds",
+      "source": "Enable sounds for agent",
+      "offsets": [
+        5138741
+      ]
+    },
+    {
+      "key": "notifications.soundsDescription",
+      "source": "Play a sound when your action is needed or the agent finishes.",
+      "offsets": [
+        5138779
+      ]
+    },
+    {
+      "key": "notifications.agentNotifications",
+      "source": "Enable notifications for agent",
+      "offsets": [
+        5138951
+      ]
+    },
+    {
+      "key": "notifications.agentNotificationsDescription",
+      "source": "Show system notifications when your action is needed or the agent finishes.",
+      "offsets": [
+        5138996
+      ]
+    },
+    {
+      "key": "notifications.title",
+      "source": "Notifications",
+      "offsets": [
+        5481086,
+        5481182
+      ]
+    },
+    {
+      "key": "notifications.description",
+      "source": "Manage your notification preferences.",
+      "offsets": [
+        5481114
+      ]
+    },
+    {
+      "key": "notifications.volumeDescription",
+      "source": "Set the volume of agent sounds.",
+      "offsets": [
+        5480299
+      ]
+    },
+    {
+      "key": "notifications.chimeVolume",
+      "source": "Chime volume",
+      "offsets": [
+        5480444
+      ]
+    },
+    {
+      "key": "models.quota",
+      "source": "Model Quota",
+      "offsets": [
+        5476911,
+        5477179,
+        5479599
+      ]
+    },
+    {
+      "key": "models.quotaUnavailable",
+      "source": "No quota information available.",
+      "offsets": [
+        5477301
+      ]
+    },
+    {
+      "key": "models.usage",
+      "source": "Models & Usage",
+      "offsets": [
+        5477545
+      ]
+    },
+    {
+      "key": "models.refresh",
+      "source": "Refresh quota and credits data",
+      "offsets": [
+        5477650,
+        5477696
+      ]
+    },
+    {
+      "key": "models.description",
+      "source": "Manage your model quota and credits.",
+      "offsets": [
+        5477828
+      ]
+    },
+    {
+      "key": "models.plan",
+      "source": "Plan",
+      "offsets": [
+        5477913
+      ]
+    },
+    {
+      "key": "models.yourPlan",
+      "source": "Your plan: ",
+      "offsets": [
+        5478020
+      ]
+    },
+    {
+      "key": "models.modelCredits",
+      "source": "Model Credits",
+      "offsets": [
+        5478487
+      ]
+    },
+    {
+      "key": "models.overages",
+      "source": "Enable AI credit overages",
+      "offsets": [
+        5478556
+      ]
+    },
+    {
+      "key": "models.seeActivity",
+      "source": "See Activity",
+      "offsets": [
+        5479228
+      ]
+    },
+    {
+      "key": "models.getCredits",
+      "source": "Get More AI Credits",
+      "offsets": [
+        5479517
+      ]
+    },
+    {
+      "key": "models.creditBalance",
+      "source": "`Available AI credits: ${y??\"0\"}`",
+      "offsets": [
+        5478829
+      ],
+      "format": {
+        "balance": "y??\"0\""
+      }
+    },
+    {
+      "key": "browser.sidePanel",
+      "source": "Side Panel",
+      "offsets": [
+        5134603
+      ]
+    },
+    {
+      "key": "browser.builtIn",
+      "source": "Built-in Browser",
+      "offsets": [
+        5134616
+      ]
+    },
+    {
+      "key": "browser.newTab",
+      "source": "New Tab",
+      "offsets": [
+        5134639
+      ]
+    },
+    {
+      "key": "browser.external",
+      "source": "External Browser",
+      "offsets": [
+        5134649
+      ]
+    },
+    {
+      "key": "browser.openLinks",
+      "source": "Open links in",
+      "offsets": [
+        5141026
+      ]
+    },
+    {
+      "key": "browser.openLinksDescription",
+      "source": "Choose where links open by default when clicked.",
+      "offsets": [
+        5141054
+      ]
+    },
+    {
+      "key": "browser.downloads",
+      "source": "Download location",
+      "offsets": [
+        5141429
+      ]
+    },
+    {
+      "key": "browser.enableAgent",
+      "source": "Enable browser agent",
+      "offsets": [
+        5141517
+      ]
+    },
+    {
+      "key": "browser.agentDescription",
+      "source": "Let the agent open URLs, read web pages, and interact with browser content. This gives the agent access to important (and often critical) knowledge and methods of validation, but any browser integration does increase exposure to external malicious parties for security exploits.",
+      "offsets": [
+        5141552
+      ]
+    },
+    {
+      "key": "browser.jsPolicy",
+      "source": "Browser JavaScript execution policy",
+      "offsets": [
+        5141930
+      ]
+    },
+    {
+      "key": "browser.jsPolicyDescription",
+      "source": "Controls whether the agent can run custom JavaScript to automate complex browser actions.",
+      "offsets": [
+        5141980
+      ]
+    },
+    {
+      "key": "browser.data",
+      "source": "Browsing data",
+      "offsets": [
+        5390323
+      ]
+    },
+    {
+      "key": "browser.dataDescription",
+      "source": "Clear history, cookies and site data from the built-in browser, or manage cookies for each site.",
+      "offsets": [
+        5390367
+      ]
+    },
+    {
+      "key": "browser.manage",
+      "source": "Manage",
+      "offsets": [
+        5390709
+      ]
+    },
+    {
+      "key": "browser.clear",
+      "source": "Clear",
+      "offsets": [
+        5390986,
+        5393174
+      ]
+    },
+    {
+      "key": "browser.cookiesBySite",
+      "source": "Cookies by Site",
+      "offsets": [
+        5391053
+      ]
+    },
+    {
+      "key": "browser.confirmClear",
+      "source": "Clear Browsing Data?",
+      "offsets": [
+        5391305
+      ]
+    },
+    {
+      "key": "browser.confirmClearDescription",
+      "source": "Choose what to clear from the built-in browser. It can't be undone.",
+      "offsets": [
+        5391444
+      ]
+    },
+    {
+      "key": "browser.history",
+      "source": "Browsing history",
+      "offsets": [
+        5391807
+      ]
+    },
+    {
+      "key": "browser.historyDescription",
+      "source": "Visited URLs and autocomplete suggestions.",
+      "offsets": [
+        5391895
+      ]
+    },
+    {
+      "key": "browser.cookies",
+      "source": "Cookies and other site data",
+      "offsets": [
+        5392178
+      ]
+    },
+    {
+      "key": "browser.cookiesDescription",
+      "source": "Cookies, site storage and cache. Signs you out of all sites in the built-in browser and reloads its open tabs.",
+      "offsets": [
+        5392276
+      ]
+    },
+    {
+      "key": "browser.activeClearWarning",
+      "source": "An agent is using the built-in browser. Clearing its data signs the agent out of sites and may interrupt its task.",
+      "offsets": [
+        5392519
+      ]
+    },
+    {
+      "key": "browser.clearFailure",
+      "source": "Couldn't clear browsing data. Try again.",
+      "offsets": [
+        5392744
+      ]
+    },
+    {
+      "key": "browser.cancel",
+      "source": "Cancel",
+      "offsets": [
+        5392986
+      ]
+    },
+    {
+      "key": "browser.cookiesLoadFailure",
+      "source": "Couldn't load cookies.",
+      "offsets": [
+        5395004
+      ]
+    },
+    {
+      "key": "browser.retry",
+      "source": "Retry",
+      "offsets": [
+        5395127
+      ]
+    },
+    {
+      "key": "browser.noCookies",
+      "source": "No sites have cookies in the built-in browser.",
+      "offsets": [
+        5395281
+      ]
+    },
+    {
+      "key": "browser.searchSites",
+      "source": "Search sites...",
+      "offsets": [
+        5397089
+      ]
+    },
+    {
+      "key": "browser.actuationPermissions",
+      "source": "Browser Actuation Permissions",
+      "offsets": [
+        5397475
+      ]
+    },
+    {
+      "key": "browser.executeUrls",
+      "source": "Execute URLs",
+      "offsets": [
+        5397591
+      ]
+    },
+    {
+      "key": "browser.executeUrlsDescription",
+      "source": "Allow/deny agent browser actuation access to specific URLs.",
+      "offsets": [
+        5397618
+      ]
+    },
+    {
+      "key": "browser.downloadFiles",
+      "source": "Download files",
+      "offsets": [
+        5397880
+      ]
+    },
+    {
+      "key": "browser.downloadFilesDescription",
+      "source": "Allow/deny agent browser file downloads from specific sites.",
+      "offsets": [
+        5397909
+      ]
+    },
+    {
+      "key": "browser.organizationDomains",
+      "source": "Organization Allowed Domains (Read-Only)",
+      "offsets": [
+        5398191
+      ]
+    },
+    {
+      "key": "browser.organizationDomainsDescription",
+      "source": "These allowed domain rules are set by your organization's administrator and cannot be removed.",
+      "offsets": [
+        5398363
+      ]
+    },
+    {
+      "key": "browser.downloadFolderDescription",
+      "source": "Folder where files downloaded in the built-in browser are saved.",
+      "offsets": [
+        5399677
+      ]
+    },
+    {
+      "key": "browser.reset",
+      "source": "Reset",
+      "offsets": [
+        5400291
+      ]
+    },
+    {
+      "key": "browser.history",
+      "source": "Browsing history",
+      "offsets": [
+        5401925
+      ]
+    },
+    {
+      "key": "browser.clear",
+      "source": "Clear",
+      "offsets": [
+        5402251
+      ]
+    },
+    {
+      "key": "browser.clearPreviewHistory",
+      "source": "Clear visited URLs and autocomplete suggestions from side panel preview.",
+      "offsets": [
+        5401958
+      ]
+    },
+    {
+      "key": "browser.clearBuiltInHistory",
+      "source": "Clear visited URLs and autocomplete suggestions from the built-in browser.",
+      "offsets": [
+        5402033
+      ]
+    },
+    {
+      "key": "browser.agentDisabled",
+      "source": "The browser subagent has been disabled by your administrator. Contact your administrator to enable browser use.",
+      "offsets": [
+        5402322
+      ]
+    },
+    {
+      "key": "browser.actuationRules",
+      "source": "Browser actuation rules",
+      "offsets": [
+        5402745
+      ]
+    },
+    {
+      "key": "browser.actuationRulesDescription",
+      "source": "Configure allowed and denied URLs for the browser subagent. It runs in the built-in browser, so no separate browser install is needed.",
+      "offsets": [
+        5402785
+      ]
+    },
+    {
+      "key": "browser.edit",
+      "source": "Edit",
+      "offsets": [
+        5403300
+      ]
+    },
+    {
+      "key": "browser.title",
+      "source": "Browser",
+      "offsets": [
+        5403345,
+        5403520
+      ]
+    },
+    {
+      "key": "browser.description",
+      "source": "Configure built-in browser, link opening, and browser subagent preferences.",
+      "offsets": [
+        5403367
+      ]
+    },
+    {
+      "key": "conversations.title",
+      "source": "Conversations",
+      "offsets": [
+        5821782
+      ]
+    },
+    {
+      "key": "conversations.description",
+      "source": "`Agent settings and permissions for conversations outside of ${A.lowercasePlural}.`",
+      "offsets": [
+        5822389
+      ],
+      "format": {
+        "workspaces": {
+          "source": "A.lowercasePlural",
+          "display": {
+            "projects": "conversations.projects",
+            "workspaces": "conversations.workspaces"
+          }
+        }
+      }
+    },
+    {
+      "key": "conversations.settings",
+      "source": "`Settings for conversations outside of ${A.lowercasePlural}.`",
+      "offsets": [
+        5822473
+      ],
+      "format": {
+        "workspaces": {
+          "source": "A.lowercasePlural",
+          "display": {
+            "projects": "conversations.projects",
+            "workspaces": "conversations.workspaces"
+          }
+        }
+      }
+    },
+    {
+      "key": "sidebar.newConversation",
+      "source": "New Conversation",
+      "offsets": [
+        9769131,
+        9769304
+      ]
+    },
+    {
+      "key": "sidebar.customizations",
+      "source": "Customizations",
+      "offsets": [
+        9770051,
+        9770212
+      ]
+    },
+    {
+      "key": "sidebar.plugins",
+      "source": "Plugins",
+      "offsets": [
+        9770436
+      ]
+    },
+    {
+      "key": "sidebar.automations",
+      "source": "Automations",
+      "offsets": [
+        6658695,
+        6658722
+      ]
+    },
+    {
+      "key": "sidebar.workspaces",
+      "source": "Workspaces",
+      "offsets": [
+        9747844
+      ]
+    },
+    {
+      "key": "sidebar.projects",
+      "source": "Projects",
+      "offsets": [
+        9747857
+      ]
+    },
+    {
+      "key": "sidebar.conversations",
+      "source": "Conversations",
+      "offsets": [
+        9747912
+      ]
+    },
+    {
+      "key": "sidebar.addWorkspace",
+      "source": "Add Workspace",
+      "offsets": [
+        9748744,
+        9748850
+      ]
+    },
+    {
+      "key": "sidebar.createProject",
+      "source": "Create New Project",
+      "offsets": [
+        9748760,
+        9748866
+      ]
+    },
+    {
+      "key": "sidebar.displayOptions",
+      "source": "Display Options",
+      "offsets": [
+        9748932
+      ]
+    },
+    {
+      "key": "sidebar.composer",
+      "source": "Ask anything, @ to mention",
+      "offsets": [
+        9164933
+      ]
+    },
+    {
+      "key": "sidebar.composerActions",
+      "source": ", / for actions",
+      "offsets": [
+        9164890,
+        9164965
+      ]
+    },
+    {
+      "key": "menu.checkUpdates",
+      "source": "Check for Updates",
+      "offsets": [
+        9206431
+      ]
+    },
+    {
+      "key": "menu.newConversation",
+      "source": "New Conversation",
+      "offsets": [
+        9206532
+      ]
+    },
+    {
+      "key": "menu.workspace",
+      "source": "Workspace",
+      "offsets": [
+        9207608
+      ]
+    },
+    {
+      "key": "menu.view",
+      "source": "View",
+      "offsets": [
+        9207671
+      ]
+    },
+    {
+      "key": "menu.window",
+      "source": "Window",
+      "offsets": [
+        9207729
+      ]
+    },
+    {
+      "key": "settings.chat",
+      "source": "Chat",
+      "offsets": [
+        5132542
+      ]
+    },
+    {
+      "key": "settings.chatLayout",
+      "source": "Chat Layout",
+      "offsets": [
+        5132595
+      ]
+    },
+    {
+      "key": "settings.advanced",
+      "source": "Advanced Settings",
+      "offsets": [
+        5325194
+      ]
+    },
+    {
+      "key": "permissions.actionDescription",
+      "source": "Controls the actions the agent can take.",
+      "offsets": [
+        5639173,
+        5639329
+      ]
+    },
+    {
+      "key": "permissions.unavailableSandbox",
+      "source": "`${a.map(b=>RL[b].label).join(\" and \")} ${a.length>1?\"need\":\"needs\"} the terminal sandbox, which isn't available on this host.`",
+      "offsets": [
+        3839650
+      ],
+      "format": {
+        "actions": {
+          "source": "a.map(b=>RL[b].label)",
+          "join": "permissions.sandboxJoin"
+        }
+      }
+    },
+    {
+      "source": "p.label",
+      "offsets": [
+        5621310
+      ],
+      "display": {
+        "Knowledge Work": "general.knowledgeWork",
+        "Software Engineering": "general.softwareEngineering"
+      }
+    },
+    {
+      "source": "p.description",
+      "offsets": [
+        5621411
+      ],
+      "display": {
+        "Simplified interface for research, writing, and everyday tasks.": "general.knowledgeWorkDescription",
+        "Full interface for coding, developer tools, and managing agents.": "general.softwareEngineeringDescription"
+      }
+    },
+    {
+      "key": "appearance.preset",
+      "source": "Preset",
+      "offsets": [
+        12020072
+      ]
+    },
+    {
+      "key": "appearance.resetToPreset",
+      "source": "Reset to preset",
+      "offsets": [
+        12020252,
+        12020525
+      ]
+    },
+    {
+      "key": "appearance.background",
+      "source": "Background",
+      "offsets": [
+        12021243
+      ]
+    },
+    {
+      "key": "appearance.foreground",
+      "source": "Foreground",
+      "offsets": [
+        12021379
+      ]
+    },
+    {
+      "key": "appearance.accent",
+      "source": "Accent",
+      "offsets": [
+        12021860
+      ]
+    },
+    {
+      "key": "appearance.codePreview",
+      "source": "Code Preview",
+      "offsets": [
+        12022454
+      ]
+    },
+    {
+      "key": "appearance.fromPlugin",
+      "source": "From a plugin",
+      "offsets": [
+        12020773
+      ]
+    },
+    {
+      "source": "U",
+      "offsets": [
+        12020684
+      ],
+      "display": {
+        "Default Dark": "appearance.defaultDark",
+        "Default Light": "appearance.defaultLight",
+        "Legacy Dark": "appearance.legacyDark",
+        "Legacy Light": "appearance.legacyLight"
+      }
+    },
+    {
+      "key": "shortcuts.navigation",
+      "source": "Navigation",
+      "offsets": [
+        5533890
+      ]
+    },
+    {
+      "key": "shortcuts.conversation",
+      "source": "Conversation",
+      "offsets": [
+        5533916
+      ]
+    },
+    {
+      "key": "shortcuts.layout",
+      "source": "Layout Controls",
+      "offsets": [
+        5533938
+      ]
+    },
+    {
+      "key": "shortcuts.openConversationNewTab",
+      "source": "Open Conversation in New Tab",
+      "offsets": [
+        5534022
+      ]
+    },
+    {
+      "key": "command.start_voice_recording",
+      "source": "Start Voice Recording",
+      "offsets": [
+        1919840
+      ]
+    },
+    {
+      "key": "command.stop_voice_recording",
+      "source": "Stop Voice Recording",
+      "offsets": [
+        1919902
+      ]
+    },
+    {
+      "key": "command.toggle_voice_recording",
+      "source": "Toggle Voice Recording",
+      "offsets": [
+        1919969
+      ]
+    },
+    {
+      "key": "command.mute_voice_mic",
+      "source": "Mute Voice Mic",
+      "offsets": [
+        1920029
+      ]
+    },
+    {
+      "key": "command.mute_voice_speaker",
+      "source": "Mute Voice Speaker",
+      "offsets": [
+        1920090
+      ]
+    },
+    {
+      "key": "command.toggle_terminal",
+      "source": "Toggle Terminal",
+      "offsets": [
+        1920155
+      ]
+    },
+    {
+      "key": "command.toggle_word_wrap",
+      "source": "Toggle Word Wrap",
+      "offsets": [
+        1920216
+      ]
+    },
+    {
+      "key": "command.toggle_project_selector",
+      "source": "Toggle Project Selector",
+      "offsets": [
+        1920296
+      ]
+    },
+    {
+      "key": "command.toggle_environment_selector",
+      "source": "Toggle Environment Selector",
+      "offsets": [
+        1920370
+      ]
+    },
+    {
+      "key": "command.toggle_side_panel",
+      "source": "Toggle Side Panel",
+      "offsets": [
+        1920438
+      ]
+    },
+    {
+      "key": "command.toggle_maximize_side_panel",
+      "source": "Toggle Maximize Side Panel",
+      "offsets": [
+        1920508
+      ]
+    },
+    {
+      "key": "command.toggle_overview_panel",
+      "source": "Toggle Overview Panel",
+      "offsets": [
+        1920583
+      ]
+    },
+    {
+      "key": "command.new_conversation",
+      "source": "New Conversation",
+      "offsets": [
+        1920650
+      ]
+    },
+    {
+      "key": "command.new_window",
+      "source": "New Window",
+      "offsets": [
+        1920711
+      ]
+    },
+    {
+      "key": "command.close_tab",
+      "source": "Close Tab",
+      "offsets": [
+        1920760
+      ]
+    },
+    {
+      "key": "command.open_settings",
+      "source": "Open Settings",
+      "offsets": [
+        1920811
+      ]
+    },
+    {
+      "key": "command.split_terminal",
+      "source": "Split Terminal",
+      "offsets": [
+        1920871
+      ]
+    },
+    {
+      "key": "command.split_conversation_vertically",
+      "source": "Split Conversation Vertically",
+      "offsets": [
+        1920947
+      ]
+    },
+    {
+      "key": "command.split_conversation_horizontally",
+      "source": "Split Conversation Horizontally",
+      "offsets": [
+        1921027
+      ]
+    },
+    {
+      "key": "command.equalize_split_panes",
+      "source": "Equalize Split Panes",
+      "offsets": [
+        1921107
+      ]
+    },
+    {
+      "key": "command.new_terminal_tab",
+      "source": "New Terminal Tab",
+      "offsets": [
+        1921176
+      ]
+    },
+    {
+      "key": "command.new_tab",
+      "source": "New Tab",
+      "offsets": [
+        1921229
+      ]
+    },
+    {
+      "key": "command.reopen_closed_tab",
+      "source": "Reopen Closed Tab",
+      "offsets": [
+        1921277
+      ]
+    },
+    {
+      "key": "command.file_picker",
+      "source": "File Picker",
+      "offsets": [
+        1921344
+      ]
+    },
+    {
+      "key": "command.open_command_palette",
+      "source": "Open Command Palette",
+      "offsets": [
+        1921409
+      ]
+    },
+    {
+      "key": "command.open_conversation_picker",
+      "source": "Open Conversation Picker",
+      "offsets": [
+        1921477
+      ]
+    },
+    {
+      "key": "command.search_conversations",
+      "source": "Search Conversations",
+      "offsets": [
+        1921542
+      ]
+    },
+    {
+      "key": "command.open_workspace_selector",
+      "source": "Open Workspace Selector",
+      "offsets": [
+        1921607
+      ]
+    },
+    {
+      "key": "command.open_in_cider",
+      "source": "Open in Cider",
+      "offsets": [
+        1921664
+      ]
+    },
+    {
+      "key": "command.add_to_chat",
+      "source": "Add to Chat",
+      "offsets": [
+        1921705,
+        1921794
+      ]
+    },
+    {
+      "key": "command.quote_selection",
+      "source": "Quote Selection",
+      "offsets": [
+        1921837
+      ]
+    },
+    {
+      "key": "command.side_question_selection",
+      "source": "Side Question Selection",
+      "offsets": [
+        1921911
+      ]
+    },
+    {
+      "key": "command.open_in_code_search",
+      "source": "Open in Code Search",
+      "offsets": [
+        1921990
+      ]
+    },
+    {
+      "key": "command.comment_on_selection",
+      "source": "Comment on Selection",
+      "offsets": [
+        1922041
+      ]
+    },
+    {
+      "key": "command.focus_input",
+      "source": "Focus Input",
+      "offsets": [
+        1922098
+      ]
+    },
+    {
+      "key": "command.zoom_in",
+      "source": "Zoom In",
+      "offsets": [
+        1922139
+      ]
+    },
+    {
+      "key": "command.zoom_out",
+      "source": "Zoom Out",
+      "offsets": [
+        1922180
+      ]
+    },
+    {
+      "key": "command.reset_zoom",
+      "source": "Reset Zoom",
+      "offsets": [
+        1922225
+      ]
+    },
+    {
+      "key": "command.find_in_pane",
+      "source": "Find in Pane",
+      "offsets": [
+        1922278
+      ]
+    },
+    {
+      "key": "command.go_back",
+      "source": "Go Back",
+      "offsets": [
+        1922348
+      ]
+    },
+    {
+      "key": "command.go_forward",
+      "source": "Go Forward",
+      "offsets": [
+        1922420
+      ]
+    },
+    {
+      "key": "command.code_search",
+      "source": "Code Search",
+      "offsets": [
+        1922499
+      ]
+    },
+    {
+      "key": "command.automations",
+      "source": "Automations",
+      "offsets": [
+        1922552
+      ]
+    },
+    {
+      "key": "command.select_next_conversation",
+      "source": "Select Next Conversation",
+      "offsets": [
+        1922618
+      ]
+    },
+    {
+      "key": "command.select_previous_conversation",
+      "source": "Select Previous Conversation",
+      "offsets": [
+        1922685
+      ]
+    },
+    {
+      "key": "command.move_conversation_up",
+      "source": "Move Conversation Up",
+      "offsets": [
+        1923488
+      ]
+    },
+    {
+      "key": "command.move_conversation_down",
+      "source": "Move Conversation Down",
+      "offsets": [
+        1923545
+      ]
+    },
+    {
+      "key": "command.open_keyboard_shortcuts",
+      "source": "Open Keyboard Shortcuts",
+      "offsets": [
+        1923599
+      ]
+    },
+    {
+      "key": "command.terminal_add_to_chat",
+      "source": "Terminal: Add to Chat",
+      "offsets": [
+        1923695
+      ]
+    },
+    {
+      "key": "command.toggle_sidebar",
+      "source": "Toggle Sidebar",
+      "offsets": [
+        1923834
+      ]
+    },
+    {
+      "key": "command.provide_feedback",
+      "source": "Provide Feedback",
+      "offsets": [
+        1923901
+      ]
+    },
+    {
+      "key": "command.copy_conversation_markdown",
+      "source": "Copy Conversation Markdown",
+      "offsets": [
+        1923990
+      ]
+    },
+    {
+      "key": "command.archive_this_conversation",
+      "source": "Archive This Conversation",
+      "offsets": [
+        1924088
+      ]
+    },
+    {
+      "key": "command.pin_this_conversation",
+      "source": "Pin This Conversation",
+      "offsets": [
+        1924176
+      ]
+    },
+    {
+      "key": "command.unpin_this_conversation",
+      "source": "Unpin This Conversation",
+      "offsets": [
+        1924259
+      ]
+    },
+    {
+      "key": "command.find_in_conversation",
+      "source": "Find in Conversation",
+      "offsets": [
+        1924350
+      ]
+    },
+    {
+      "key": "command.jump_to_previous_prompt",
+      "source": "Jump to Previous Prompt",
+      "offsets": [
+        1924435
+      ]
+    },
+    {
+      "key": "command.jump_to_next_prompt",
+      "source": "Jump to Next Prompt",
+      "offsets": [
+        1924525
+      ]
+    },
+    {
+      "key": "command.mark_all_as_read",
+      "source": "Mark All as Read",
+      "offsets": [
+        1924609
+      ]
+    },
+    {
+      "key": "command.mark_this_conversation_as_read",
+      "source": "Mark This Conversation as Read",
+      "offsets": [
+        1924690
+      ]
+    },
+    {
+      "key": "command.mark_this_conversation_as_unread",
+      "source": "Mark This Conversation as Unread",
+      "offsets": [
+        1924787
+      ]
+    },
+    {
+      "key": "command.rename_this_conversation",
+      "source": "Rename This Conversation",
+      "offsets": [
+        1924895
+      ]
+    },
+    {
+      "key": "command.move_to_new_group",
+      "source": "Move to New Group",
+      "offsets": [
+        1924978
+      ]
+    },
+    {
+      "key": "command.remove_from_group",
+      "source": "Remove from Group",
+      "offsets": [
+        1925068
+      ]
+    },
+    {
+      "key": "command.copy_conversation_id",
+      "source": "Copy Conversation ID",
+      "offsets": [
+        1925254
+      ]
+    },
+    {
+      "key": "command.copy_trajectory_id",
+      "source": "Copy Trajectory ID",
+      "offsets": [
+        1925343
+      ]
+    },
+    {
+      "key": "command.download_diagnostics",
+      "source": "Download Diagnostics",
+      "offsets": [
+        1925413
+      ]
+    },
+    {
+      "key": "command.toggle_between_light_dark_themes",
+      "source": "Toggle Between Light/Dark Themes",
+      "offsets": [
+        1925472
+      ]
+    },
+    {
+      "key": "command.switch_to_this_computer",
+      "source": "Switch to This Computer",
+      "offsets": [
+        1925723
+      ]
+    },
+    {
+      "key": "command.previous_side_panel_tab",
+      "source": "Previous Side Panel Tab",
+      "offsets": [
+        1925803
+      ]
+    },
+    {
+      "key": "command.next_side_panel_tab",
+      "source": "Next Side Panel Tab",
+      "offsets": [
+        1925863
+      ]
+    },
+    {
+      "key": "command.collapse_all_folders",
+      "source": "Collapse All Folders",
+      "offsets": [
+        1925925
+      ]
+    },
+    {
+      "key": "command.expand_all_folders",
+      "source": "Expand All Folders",
+      "offsets": [
+        1926004
+      ]
+    },
+    {
+      "key": "command.select_all",
+      "source": "Select All",
+      "offsets": [
+        1926068,
+        1926107
+      ]
+    },
+    {
+      "key": "command.cancel_generation",
+      "source": "Cancel Generation",
+      "offsets": [
+        1926145
+      ]
+    },
+    {
+      "key": "command.submit_prompt_alternate_to_enter",
+      "source": "Submit Prompt (Alternate to Enter)",
+      "offsets": [
+        1926186
+      ]
+    },
+    {
+      "key": "command.select_sidebar_item_1",
+      "source": "Select Sidebar Item 1",
+      "offsets": [
+        1922748
+      ]
+    },
+    {
+      "key": "command.select_sidebar_item_2",
+      "source": "Select Sidebar Item 2",
+      "offsets": [
+        1922831
+      ]
+    },
+    {
+      "key": "command.select_sidebar_item_3",
+      "source": "Select Sidebar Item 3",
+      "offsets": [
+        1922913
+      ]
+    },
+    {
+      "key": "command.select_sidebar_item_4",
+      "source": "Select Sidebar Item 4",
+      "offsets": [
+        1922995
+      ]
+    },
+    {
+      "key": "command.select_sidebar_item_5",
+      "source": "Select Sidebar Item 5",
+      "offsets": [
+        1923077
+      ]
+    },
+    {
+      "key": "command.select_sidebar_item_6",
+      "source": "Select Sidebar Item 6",
+      "offsets": [
+        1923159
+      ]
+    },
+    {
+      "key": "command.select_sidebar_item_7",
+      "source": "Select Sidebar Item 7",
+      "offsets": [
+        1923241
+      ]
+    },
+    {
+      "key": "command.select_sidebar_item_8",
+      "source": "Select Sidebar Item 8",
+      "offsets": [
+        1923324
+      ]
+    },
+    {
+      "key": "command.select_sidebar_item_9",
+      "source": "Select Sidebar Item 9",
+      "offsets": [
+        1923406
+      ]
+    },
+    {
+      "key": "models.defaultRouting",
+      "source": "Default",
+      "offsets": [
+        5470242
+      ]
+    },
+    {
+      "key": "models.customRouting",
+      "source": "Custom",
+      "offsets": [
+        5470275
+      ]
+    },
+    {
+      "key": "models.orchestrator",
+      "source": "Orchestrator Settings",
+      "offsets": [
+        5471706
+      ]
+    },
+    {
+      "key": "models.orchestratorDescription",
+      "source": "Choose the models Orchestrator uses. A larger, smarter orchestrator model with a faster, cheaper executor gives high quality for fewer tokens.",
+      "offsets": [
+        5471739
+      ]
+    },
+    {
+      "key": "models.selection",
+      "source": "Model selection",
+      "offsets": [
+        5471973
+      ]
+    },
+    {
+      "key": "models.selectionDescription",
+      "source": "Default uses server-managed routing and Orchestrator quota. Custom pins specific models for orchestration and execution.",
+      "offsets": [
+        5472003
+      ]
+    },
+    {
+      "key": "models.orchestratorSelection",
+      "source": "Orchestrator model selection",
+      "offsets": [
+        5472225
+      ]
+    },
+    {
+      "key": "models.orchestratorModel",
+      "source": "Orchestrator Model",
+      "offsets": [
+        5472368
+      ]
+    },
+    {
+      "key": "models.orchestratorModelDescription",
+      "source": "Plans the work, makes design decisions, and reviews the result. Pick a top-tier model. You can also pick one per conversation from the Orchestrator row in the model menu.",
+      "offsets": [
+        5472402
+      ]
+    },
+    {
+      "key": "models.executorModel",
+      "source": "Executor Model",
+      "offsets": [
+        5472704
+      ]
+    },
+    {
+      "key": "models.executorModelDescription",
+      "source": "Carries out the plan: searches, edits, builds, and tests. Pick a faster, cheaper model.",
+      "offsets": [
+        5472733
+      ]
+    },
+    {
+      "key": "models.overagesDescription",
+      "source": "`When toggled on, ${g} will use your AI credits to fulfill model requests once you're out of model quota. ${g} will always use your model quota first before using AI credits.`",
+      "offsets": [
+        5478596
+      ],
+      "format": {
+        "product": "g",
+        "productAgain": "g"
+      }
+    },
+    {
+      "key": "conversations.customizations",
+      "source": "Customizations",
+      "offsets": [
+        5822872
+      ]
+    },
+    {
+      "key": "conversations.allWorkspaces",
+      "source": "All Workspaces",
+      "offsets": [
+        5823212
+      ]
+    },
+    {
+      "key": "conversations.tokenBreakdown",
+      "source": "The breakdown below shows token usage from customizations like rules, skills, and MCP. If a budget is exceeded, large rules are demoted to path pointers and large customizations are excluded automatically.",
+      "offsets": [
+        5557213
+      ]
+    },
+    {
+      "key": "conversations.noCustomizations",
+      "source": "There are no customizations enabled.",
+      "offsets": [
+        5557781
+      ]
+    },
+    {
+      "key": "menu.createProject",
+      "source": "Create Project",
+      "offsets": [
+        9206596
+      ]
+    },
+    {
+      "key": "menu.commandPalette",
+      "source": "Command Palette",
+      "offsets": [
+        9206877
+      ]
+    },
+    {
+      "key": "menu.zoomIn",
+      "source": "Zoom In",
+      "offsets": [
+        9207043
+      ]
+    },
+    {
+      "key": "menu.zoomOut",
+      "source": "Zoom Out",
+      "offsets": [
+        9207084
+      ]
+    },
+    {
+      "key": "menu.resetZoom",
+      "source": "Reset Zoom",
+      "offsets": [
+        9207127
+      ]
+    },
+    {
+      "key": "menu.minimize",
+      "source": "Minimize",
+      "offsets": [
+        9207217
+      ]
+    },
+    {
+      "key": "menu.maximize",
+      "source": "Maximize",
+      "offsets": [
+        9207261
+      ]
+    },
+    {
+      "key": "menu.close",
+      "source": "Close",
+      "offsets": [
+        9207305
+      ]
+    },
+    {
+      "key": "customizations.title",
+      "source": "Customizations",
+      "offsets": [
+        9386632
+      ]
+    },
+    {
+      "key": "customizations.title",
+      "source": "Customizations",
+      "offsets": [
+        9394540,
+        9394748
+      ]
+    },
+    {
+      "key": "customizations.bundles",
+      "source": "Bundles",
+      "offsets": [
+        9394786,
+        9394826
+      ]
+    },
+    {
+      "key": "sidebar.settings",
+      "source": "Settings",
+      "offsets": [
+        9772439,
+        9772518
+      ]
+    },
+    {
+      "key": "composer.local",
+      "source": "This Computer",
+      "offsets": [
+        8878413
+      ]
+    },
+    {
+      "key": "composer.remote",
+      "source": "Remote",
+      "offsets": [
+        8878450
+      ]
+    },
+    {
+      "key": "composer.noProject",
+      "source": "No Project",
+      "offsets": [
+        8896753,
+        8902443
+      ]
+    },
+    {
+      "key": "composer.local",
+      "source": "This Computer",
+      "offsets": [
+        9651193
+      ]
+    },
+    {
+      "key": "customizations.marketplace",
+      "source": "Marketplace",
+      "offsets": [
+        9380718
+      ]
+    },
+    {
+      "key": "customizations.installed",
+      "source": "Installed",
+      "offsets": [
+        9380787
+      ]
+    },
+    {
+      "key": "customizations.category",
+      "source": "Category",
+      "offsets": [
+        9382190
+      ]
+    },
+    {
+      "key": "customizations.connected",
+      "source": "Connected",
+      "offsets": [
+        9383059,
+        9383613
+      ]
+    },
+    {
+      "key": "customizations.ready",
+      "source": "Ready",
+      "offsets": [
+        9383685
+      ]
+    },
+    {
+      "key": "customizations.loading",
+      "source": "Loading apps...",
+      "offsets": [
+        9383968
+      ]
+    },
+    {
+      "key": "customizations.connectedApps",
+      "source": "Apps connected to your account",
+      "offsets": [
+        9384392
+      ]
+    },
+    {
+      "key": "customizations.connectedDescription",
+      "source": "Sign in to an app once and your agent can use it on any device. Open an app to see the account it uses or to disconnect it.",
+      "offsets": [
+        9384494
+      ]
+    },
+    {
+      "key": "customizations.search",
+      "source": "Search customizations...",
+      "offsets": [
+        9385624
+      ]
+    },
+    {
+      "key": "customizations.noMatch",
+      "source": "No customizations match your search.",
+      "offsets": [
+        9335839
+      ]
+    },
+    {
+      "key": "customizations.skillsAndRules",
+      "source": "Skills & Rules",
+      "offsets": [
+        9335928
+      ]
+    },
+    {
+      "key": "customizations.customAgents",
+      "source": "Custom Agents",
+      "offsets": [
+        9336354
+      ]
+    },
+    {
+      "key": "customizations.customAgentError",
+      "source": "Custom Agent Error:",
+      "offsets": [
+        9336505
+      ]
+    },
+    {
+      "key": "customizations.mcpServers",
+      "source": "MCP Servers",
+      "offsets": [
+        9336717
+      ]
+    },
+    {
+      "key": "customizations.copyMcpPath",
+      "source": "Copy Config File Path",
+      "offsets": [
+        9336898
+      ]
+    },
+    {
+      "key": "customizations.mcpConfigError",
+      "source": "MCP Configuration Error:",
+      "offsets": [
+        9337180
+      ]
+    },
+    {
+      "key": "customizations.uiPlugins",
+      "source": "UI Plugins",
+      "offsets": [
+        9337667
+      ]
+    },
+    {
+      "key": "customizations.automations",
+      "source": "Automations",
+      "offsets": [
+        9337764
+      ]
+    },
+    {
+      "key": "account.title",
+      "source": "Account",
+      "offsets": [
+        5223886,
+        5224479
+      ]
+    },
+    {
+      "key": "account.description",
+      "source": "Manage your plan, credentials, and general preferences.",
+      "offsets": [
+        5223908
+      ]
+    },
+    {
+      "key": "account.general",
+      "source": "General",
+      "offsets": [
+        5223996
+      ]
+    },
+    {
+      "key": "account.telemetry",
+      "source": "Enable telemetry",
+      "offsets": [
+        5224058
+      ]
+    },
+    {
+      "key": "account.marketing",
+      "source": "Marketing emails",
+      "offsets": [
+        5224259
+      ]
+    },
+    {
+      "key": "account.manage",
+      "source": "Manage",
+      "offsets": [
+        5224967
+      ]
+    },
+    {
+      "key": "account.signInEmail",
+      "source": "Email",
+      "offsets": [
+        5226101,
+        5226184
+      ]
+    },
+    {
+      "key": "account.projectId",
+      "source": "Project ID: ",
+      "offsets": [
+        5224780
+      ]
+    },
+    {
+      "key": "account.enterprise",
+      "source": "Managed by Enterprise Gateway",
+      "offsets": [
+        5226121
+      ]
+    },
+    {
+      "key": "account.referral",
+      "source": "Google One referral",
+      "offsets": [
+        5225380
+      ]
+    },
+    {
+      "key": "account.shareReferral",
+      "source": "Share your referral link with friends",
+      "offsets": [
+        5225414
+      ]
+    },
+    {
+      "key": "account.invite",
+      "source": "Invite a Friend",
+      "offsets": [
+        5225584
+      ]
+    },
+    {
+      "key": "general.setup",
+      "source": "Command setup script",
+      "offsets": [
+        5136640
+      ]
+    },
+    {
+      "key": "general.setupDescription",
+      "source": "A shell setup script run before every command the agent executes.",
+      "offsets": [
+        5136675
+      ]
+    },
+    {
+      "key": "general.enableSandbox",
+      "source": "Enable terminal sandbox",
+      "offsets": [
+        5136903
+      ]
+    },
+    {
+      "key": "general.sandboxDescription",
+      "source": "Run terminal commands with sandbox restrictions.",
+      "offsets": [
+        5136941
+      ]
+    },
+    {
+      "key": "permissions.outsideFolders",
+      "source": "Outside of folders file access policy",
+      "offsets": [
+        5653998,
+        5654722
+      ]
+    },
+    {
+      "key": "permissions.outsideFoldersDescription",
+      "source": "Configures how the agent tries to access files outside of its working folders.",
+      "offsets": [
+        5654050
+      ]
+    },
+    {
+      "key": "permissions.autoExecution",
+      "source": "Terminal command auto execution",
+      "offsets": [
+        5654989
+      ]
+    },
+    {
+      "key": "permissions.autoExecutionDescription",
+      "source": "Controls whether terminal commands require your approval before running.",
+      "offsets": [
+        5655035
+      ]
+    },
+    {
+      "key": "permissions.sandbox",
+      "source": "Enable sandbox mode",
+      "offsets": [
+        5656465
+      ]
+    },
+    {
+      "key": "permissions.sandboxDescription",
+      "source": "Restricts agent tools to a secure, isolated local sandbox.",
+      "offsets": [
+        5656499
+      ]
+    },
+    {
+      "key": "permissions.sandboxUnsupported",
+      "source": "Terminal sandbox is not supported in this environment",
+      "offsets": [
+        5655771,
+        5656627
+      ]
+    },
+    {
+      "key": "permissions.byOrganization",
+      "source": "Disabled by organization policy",
+      "offsets": [
+        5654505,
+        5655737
+      ]
+    },
+    {
+      "source": "x",
+      "offsets": [
+        12020640
+      ],
+      "display": {
+        "Default Dark": "appearance.defaultDark",
+        "Default Light": "appearance.defaultLight",
+        "Legacy Dark": "appearance.legacyDark",
+        "Legacy Light": "appearance.legacyLight"
+      }
+    },
+    {
+      "key": "shortcuts.fileSearch",
+      "source": "Open File Search",
+      "offsets": [
+        5530634
+      ]
+    },
+    {
+      "key": "conversations.skills",
+      "source": "Skills",
+      "offsets": [
+        5573436
+      ]
+    },
+    {
+      "key": "conversations.rules",
+      "source": "Rules",
+      "offsets": [
+        5573640
+      ]
+    },
+    {
+      "key": "conversations.plugins",
+      "source": "Plugins",
+      "offsets": [
+        5573842
+      ]
+    },
+    {
+      "key": "conversations.customAgents",
+      "source": "Custom Agents",
+      "offsets": [
+        5574134
+      ]
+    },
+    {
+      "key": "models.upgrade",
+      "source": "Upgrade",
+      "offsets": [
+        5478415
+      ]
+    },
+    {
+      "key": "home.heyNamed",
+      "source": "`Hey ${a}, what should we build today?`",
+      "offsets": [
+        9612048
+      ],
+      "format": {
+        "name": "a"
+      }
+    },
+    {
+      "key": "home.welcomeNamed",
+      "source": "`Welcome back, ${a}. Where should we pick up?`",
+      "offsets": [
+        9612148
+      ],
+      "format": {
+        "name": "a"
+      }
+    },
+    {
+      "key": "home.goodNamed",
+      "source": "`Good to see you, ${a}. What's next?`",
+      "offsets": [
+        9612255
+      ],
+      "format": {
+        "name": "a"
+      }
+    },
+    {
+      "key": "home.anonymous",
+      "source": "Hey there, what should we build today?",
+      "offsets": [
+        9612096
+      ]
+    },
+    {
+      "key": "home.welcome",
+      "source": "Welcome back. Where should we pick up?",
+      "offsets": [
+        9612203
+      ]
+    },
+    {
+      "key": "home.good",
+      "source": "Good to see you. What's next?",
+      "offsets": [
+        9612301
+      ]
+    },
+    {
+      "key": "shell.projectOptions",
+      "source": "Project options",
+      "offsets": [
+        9745785
+      ]
+    },
+    {
+      "key": "shell.newProject",
+      "source": "New Project",
+      "offsets": [
+        8881491
+      ]
+    },
+    {
+      "key": "shell.pickFolder",
+      "source": "Select a folder.",
+      "offsets": [
+        8881517
+      ]
+    },
+    {
+      "key": "shell.back",
+      "source": "Back",
+      "offsets": [
+        9651000
+      ]
+    },
+    {
+      "key": "shell.createNew",
+      "source": "Create New",
+      "offsets": [
+        9651069
+      ]
+    },
+    {
+      "key": "shell.groupDrop",
+      "source": "Drop to add to group",
+      "offsets": [
+        9707360
+      ]
+    },
+    {
+      "key": "shell.noConversations",
+      "source": "No conversations yet",
+      "offsets": [
+        9707383
+      ]
+    },
+    {
+      "key": "shell.noResults",
+      "source": "No conversations found",
+      "offsets": [
+        8864570
+      ]
+    },
+    {
+      "key": "shell.emptyPicker",
+      "source": "No results found",
+      "offsets": [
+        6555466
+      ]
+    },
+    {
+      "key": "shell.showSidebar",
+      "source": "Show in Sidebar",
+      "offsets": [
+        9648351
+      ]
+    },
+    {
+      "key": "shell.showHidePlugins",
+      "source": "Show or Hide Plugins",
+      "offsets": [
+        9648676
+      ]
+    },
+    {
+      "key": "shell.loadingConversations",
+      "source": "Loading conversations...",
+      "offsets": [
+        9650021
+      ]
+    },
+    {
+      "key": "shell.updateAvailable",
+      "source": "Update Available",
+      "offsets": [
+        1990032
+      ]
+    },
+    {
+      "key": "shell.downloading",
+      "source": "Downloading Update",
+      "offsets": [
+        1990076
+      ]
+    },
+    {
+      "key": "shell.installUpdate",
+      "source": "Install Update",
+      "offsets": [
+        1990121
+      ]
+    },
+    {
+      "key": "shell.installingUpdate",
+      "source": "Installing Update",
+      "offsets": [
+        1990160
+      ]
+    },
+    {
+      "key": "shell.restartUpdate",
+      "source": "Restart to Update",
+      "offsets": [
+        1990199
+      ]
+    },
+    {
+      "key": "context.copy",
+      "source": "Copy",
+      "offsets": [
+        3835081,
+        3835315
+      ]
+    },
+    {
+      "key": "context.copied",
+      "source": "Copied to clipboard",
+      "offsets": [
+        3835355
+      ]
+    },
+    {
+      "key": "context.copyLink",
+      "source": "Copy Link",
+      "offsets": [
+        3637256
+      ]
+    },
+    {
+      "key": "context.linkSettings",
+      "source": "Link Settings",
+      "offsets": [
+        3637625
+      ]
+    },
+    {
+      "key": "context.openIn",
+      "source": "Open In",
+      "offsets": [
+        3637750
+      ]
+    },
+    {
+      "key": "context.settings",
+      "source": "Settings",
+      "offsets": [
+        3637918
+      ]
+    },
+    {
+      "key": "context.linkNewTab",
+      "source": "Open Link in New Tab",
+      "offsets": [
+        5075321
+      ]
+    },
+    {
+      "key": "context.linkExternal",
+      "source": "Open Link in External Browser",
+      "offsets": [
+        5075476
+      ]
+    },
+    {
+      "key": "context.copyLinkAddress",
+      "source": "Copy Link Address",
+      "offsets": [
+        5075629
+      ]
+    },
+    {
+      "key": "context.imageNewTab",
+      "source": "Open Image in New Tab",
+      "offsets": [
+        5075862
+      ]
+    },
+    {
+      "key": "context.copyImageAddress",
+      "source": "Copy Image Address",
+      "offsets": [
+        5076017
+      ]
+    },
+    {
+      "key": "context.cut",
+      "source": "Cut",
+      "offsets": [
+        5076358
+      ]
+    },
+    {
+      "key": "context.copy",
+      "source": "Copy",
+      "offsets": [
+        5076553
+      ]
+    },
+    {
+      "key": "context.paste",
+      "source": "Paste",
+      "offsets": [
+        5076689
+      ]
+    },
+    {
+      "key": "context.selectAll",
+      "source": "Select All",
+      "offsets": [
+        5076873
+      ]
+    },
+    {
+      "key": "context.splitRight",
+      "source": "Split Right",
+      "offsets": [
+        8822379,
+        8822668
+      ]
+    },
+    {
+      "key": "context.splitDown",
+      "source": "Split Down",
+      "offsets": [
+        8822511,
+        8822816
+      ]
+    },
+    {
+      "key": "context.replaceWithNew",
+      "source": "Replace with New",
+      "offsets": [
+        8822960
+      ]
+    },
+    {
+      "key": "context.removeSplit",
+      "source": "Remove from Split",
+      "offsets": [
+        8823049
+      ]
+    },
+    {
+      "key": "context.conversationName",
+      "source": "Conversation Name",
+      "offsets": [
+        8823382
+      ]
+    },
+    {
+      "key": "context.conversationId",
+      "source": "Conversation ID",
+      "offsets": [
+        8823441
+      ]
+    },
+    {
+      "key": "context.projectName",
+      "source": "Project Name",
+      "offsets": [
+        8823595
+      ]
+    },
+    {
+      "key": "context.restore",
+      "source": "Restore",
+      "offsets": [
+        8825717
+      ]
+    },
+    {
+      "key": "context.permanentDelete",
+      "source": "Delete Permanently",
+      "offsets": [
+        8825826
+      ]
+    },
+    {
+      "key": "context.returnInbox",
+      "source": "Return to Inbox",
+      "offsets": [
+        8825978
+      ]
+    },
+    {
+      "key": "context.resolve",
+      "source": "Resolve",
+      "offsets": [
+        8825996
+      ]
+    },
+    {
+      "key": "context.read",
+      "source": "Mark Read",
+      "offsets": [
+        8826117
+      ]
+    },
+    {
+      "key": "context.unread",
+      "source": "Mark Unread",
+      "offsets": [
+        8826129
+      ]
+    },
+    {
+      "key": "context.rename",
+      "source": "Rename",
+      "offsets": [
+        8826264
+      ]
+    },
+    {
+      "key": "context.pin",
+      "source": "Pin",
+      "offsets": [
+        8826373
+      ]
+    },
+    {
+      "key": "context.unpin",
+      "source": "Unpin",
+      "offsets": [
+        8826364
+      ]
+    },
+    {
+      "key": "context.thisConversation",
+      "source": " This Conversation",
+      "offsets": [
+        8826383
+      ]
+    },
+    {
+      "key": "context.viewDebug",
+      "source": "View Debug",
+      "offsets": [
+        8826735
+      ]
+    },
+    {
+      "key": "context.copy",
+      "source": "Copy",
+      "offsets": [
+        8826834
+      ]
+    },
+    {
+      "key": "context.fork",
+      "source": "Fork",
+      "offsets": [
+        8826940
+      ]
+    },
+    {
+      "key": "context.split",
+      "source": "Split",
+      "offsets": [
+        8827042
+      ]
+    },
+    {
+      "key": "context.share",
+      "source": "Share",
+      "offsets": [
+        8827174
+      ]
+    },
+    {
+      "key": "context.stop",
+      "source": "Stop",
+      "offsets": [
+        8827551
+      ]
+    },
+    {
+      "key": "context.archive",
+      "source": "Archive",
+      "offsets": [
+        8827661
+      ]
+    },
+    {
+      "key": "context.delete",
+      "source": "Delete",
+      "offsets": [
+        8827792
+      ]
+    },
+    {
+      "key": "context.telemetry",
+      "source": "Telemetry",
+      "offsets": [
+        8827939
+      ]
+    },
+    {
+      "key": "context.newGroup",
+      "source": "New Group",
+      "offsets": [
+        8816478
+      ]
+    },
+    {
+      "key": "context.removeGroup",
+      "source": "Remove from Group",
+      "offsets": [
+        8816586
+      ]
+    },
+    {
+      "key": "context.moveGroup",
+      "source": "Move to Group",
+      "offsets": [
+        8816735
+      ]
+    },
+    {
+      "key": "context.moveGroupNamed",
+      "source": "`Move to Group: ${a.name}`",
+      "offsets": [
+        8815747
+      ],
+      "format": {
+        "group": "a.name"
+      }
+    },
+    {
+      "key": "context.archiveConversation",
+      "source": "Archive Conversation",
+      "offsets": [
+        8842337,
+        8842429
+      ]
+    },
+    {
+      "key": "context.pin",
+      "source": "Pin",
+      "offsets": [
+        8842498
+      ]
+    },
+    {
+      "key": "context.unpin",
+      "source": "Unpin",
+      "offsets": [
+        8842490
+      ]
+    },
+    {
+      "key": "context.archiveItem",
+      "source": "`Archive ${A.capitalized}`",
+      "offsets": [
+        9745368
+      ],
+      "format": {
+        "item": {
+          "source": "A.capitalized",
+          "display": {
+            "Project": "context.typeProject",
+            "Workspace": "context.typeWorkspace",
+            "Worktree": "context.typeWorktree"
+          }
+        }
+      }
+    },
+    {
+      "key": "context.deleteItem",
+      "source": "`Delete ${A.capitalized}`",
+      "offsets": [
+        9745450
+      ],
+      "format": {
+        "item": {
+          "source": "A.capitalized",
+          "display": {
+            "Project": "context.typeProject",
+            "Workspace": "context.typeWorkspace",
+            "Worktree": "context.typeWorktree"
+          }
+        }
+      }
+    },
+    {
+      "key": "dialog.deleteConversation",
+      "source": "Delete Conversation",
+      "offsets": [
+        7352680
+      ]
+    },
+    {
+      "key": "dialog.deleteConversationDescription",
+      "source": "Are you sure you want to delete this conversation? This action cannot be undone.",
+      "offsets": [
+        7352812
+      ]
+    },
+    {
+      "key": "dialog.cancel",
+      "source": "Cancel",
+      "offsets": [
+        7353016
+      ]
+    },
+    {
+      "key": "dialog.delete",
+      "source": "Delete",
+      "offsets": [
+        7353210
+      ]
+    },
+    {
+      "key": "dialog.renameConversation",
+      "source": "Rename Conversation",
+      "offsets": [
+        8807469
+      ]
+    },
+    {
+      "key": "dialog.conversationName",
+      "source": "Conversation name",
+      "offsets": [
+        8807730,
+        8807763
+      ]
+    },
+    {
+      "key": "dialog.cancel",
+      "source": "Cancel",
+      "offsets": [
+        8808181
+      ]
+    },
+    {
+      "key": "dialog.rename",
+      "source": "Rename",
+      "offsets": [
+        8808350
+      ]
+    },
+    {
+      "key": "dialog.groupName",
+      "source": "Group name",
+      "offsets": [
+        8813161,
+        8813187
+      ]
+    },
+    {
+      "key": "dialog.duplicateGroup",
+      "source": "A group with this name already exists.",
+      "offsets": [
+        8813540
+      ]
+    },
+    {
+      "key": "dialog.newGroup",
+      "source": "New Group",
+      "offsets": [
+        8813877
+      ]
+    },
+    {
+      "key": "dialog.createGroup",
+      "source": "Create Group",
+      "offsets": [
+        8813901
+      ]
+    },
+    {
+      "key": "dialog.cancel",
+      "source": "Cancel",
+      "offsets": [
+        9762918
+      ]
+    },
+    {
+      "key": "dialog.renameGroup",
+      "source": "Rename Group",
+      "offsets": [
+        9763243
+      ]
+    },
+    {
+      "key": "dialog.rename",
+      "source": "Rename",
+      "offsets": [
+        9763270
+      ]
+    },
+    {
+      "key": "notice.renameFailed",
+      "source": "Failed to rename conversation",
+      "offsets": [
+        7364333
+      ]
+    },
+    {
+      "key": "notice.deleteFailed",
+      "source": "Failed to delete conversation",
+      "offsets": [
+        7364692
+      ]
+    },
+    {
+      "key": "notice.stopFailed",
+      "source": "Failed to stop conversation",
+      "offsets": [
+        7365284
+      ]
+    },
+    {
+      "key": "notice.movedToResolved",
+      "source": "Moved to Resolved.",
+      "offsets": [
+        8839455
+      ]
+    },
+    {
+      "key": "notice.undo",
+      "source": "Undo",
+      "offsets": [
+        8839529
+      ]
+    },
+    {
+      "key": "notice.telemetryDisabled",
+      "source": "Telemetry is disabled in Settings",
+      "offsets": [
+        8817988
+      ]
+    },
+    {
+      "key": "notice.telemetryInstructions",
+      "source": "Enable telemetry in Settings before changing per-conversation telemetry.",
+      "offsets": [
+        8818032
+      ]
+    },
+    {
+      "key": "notice.unsent",
+      "source": "Unsent draft",
+      "offsets": [
+        8844883,
+        8844904
+      ]
+    },
+    {
+      "key": "automations.singular",
+      "source": "automation",
+      "offsets": [
+        6658757
+      ]
+    },
+    {
+      "key": "automations.plural",
+      "source": "automations",
+      "offsets": [
+        6658789
+      ]
+    },
+    {
+      "key": "automations.task",
+      "source": "Task",
+      "offsets": [
+        10129479
+      ]
+    },
+    {
+      "key": "automations.where",
+      "source": "Where",
+      "offsets": [
+        10129521
+      ]
+    },
+    {
+      "key": "automations.when",
+      "source": "When",
+      "offsets": [
+        10129552
+      ]
+    },
+    {
+      "key": "automations.untitled",
+      "source": "Untitled",
+      "offsets": [
+        10133027
+      ]
+    },
+    {
+      "key": "automations.project",
+      "source": "Project",
+      "offsets": [
+        10134278,
+        10142122
+      ]
+    },
+    {
+      "key": "automations.needProject",
+      "source": "Create a project first.",
+      "offsets": [
+        10134547,
+        10142412
+      ]
+    },
+    {
+      "key": "automations.cancel",
+      "source": "Cancel",
+      "offsets": [
+        10134780,
+        10143835
+      ]
+    },
+    {
+      "key": "automations.back",
+      "source": "Back",
+      "offsets": [
+        10143766
+      ]
+    },
+    {
+      "key": "automations.trigger",
+      "source": "Trigger",
+      "offsets": [
+        10135343
+      ]
+    },
+    {
+      "key": "automations.removeTrigger",
+      "source": "Remove trigger",
+      "offsets": [
+        10135859
+      ]
+    },
+    {
+      "key": "automations.schedule",
+      "source": "Add schedule",
+      "offsets": [
+        10136414
+      ]
+    },
+    {
+      "key": "automations.triggerAdd",
+      "source": "Add trigger",
+      "offsets": [
+        10136696
+      ]
+    },
+    {
+      "key": "automations.scheduled",
+      "source": "Scheduled",
+      "offsets": [
+        10136992
+      ]
+    },
+    {
+      "key": "automations.instructions",
+      "source": "Instructions",
+      "offsets": [
+        10137348
+      ]
+    },
+    {
+      "key": "automations.instructionsExample",
+      "source": "What should the agent do on each run? For example: summarize new bugs assigned to me and anything that changed overnight.",
+      "offsets": [
+        10137509
+      ]
+    },
+    {
+      "key": "automations.environment",
+      "source": "Environment",
+      "offsets": [
+        10137812,
+        10142651,
+        10142888
+      ]
+    },
+    {
+      "key": "automations.machine",
+      "source": "Machine",
+      "offsets": [
+        10138081,
+        10138286
+      ]
+    },
+    {
+      "key": "automations.runsAs",
+      "source": "Runs as",
+      "offsets": [
+        10138447,
+        10138557,
+        10143017,
+        10143153
+      ]
+    },
+    {
+      "key": "automations.new",
+      "source": "New automation",
+      "offsets": [
+        10138657
+      ]
+    },
+    {
+      "key": "automations.what",
+      "source": "What should it do?",
+      "offsets": [
+        10139827
+      ]
+    },
+    {
+      "key": "automations.whatExample",
+      "source": "For example: every morning, summarize new bugs assigned to me and anything that changed overnight.",
+      "offsets": [
+        10139860
+      ]
+    },
+    {
+      "key": "automations.nameExample",
+      "source": "For example: Morning bug summary",
+      "offsets": [
+        10140131
+      ]
+    },
+    {
+      "key": "automations.whereRun",
+      "source": "Where should it run?",
+      "offsets": [
+        10140305
+      ]
+    },
+    {
+      "key": "automations.whenRun",
+      "source": "When should it run?",
+      "offsets": [
+        10141512
+      ]
+    },
+    {
+      "key": "automations.details",
+      "source": "Details",
+      "offsets": [
+        10141910
+      ]
+    },
+    {
+      "key": "automations.model",
+      "source": "Model",
+      "offsets": [
+        10142500
+      ]
+    },
+    {
+      "key": "automations.create",
+      "source": "Create",
+      "offsets": [
+        10135004
+      ]
+    },
+    {
+      "key": "automations.step",
+      "source": "`Step ${Ta+1} of ${Va.length}`",
+      "offsets": [
+        10143552
+      ],
+      "format": {
+        "step": "Ta+1",
+        "total": "Va.length"
+      }
+    },
+    {
+      "key": "automations.emptyList",
+      "source": "\"No \",V0.emptyMessagePlural,\" yet\"",
+      "offsets": [
+        10147884
+      ],
+      "format": {
+        "items": "V0.emptyMessagePlural"
+      }
+    },
+    {
+      "key": "automations.emptyDescription",
+      "source": "Run a prompt on a schedule, like a morning summary of yesterday's changes. Runs show up here.",
+      "offsets": [
+        10147994
+      ]
+    },
+    {
+      "key": "automations.refreshCredentials",
+      "source": "Refresh all credentials",
+      "offsets": [
+        10148965,
+        10149125
+      ]
+    },
+    {
+      "key": "automations.createLocal",
+      "source": "Creates a local automation that runs on this computer",
+      "offsets": [
+        10149241
+      ]
+    },
+    {
+      "key": "automations.createWithPrompt",
+      "source": "Create with Prompt",
+      "offsets": [
+        10149435
+      ]
+    },
+    {
+      "key": "automations.newButton",
+      "source": "New",
+      "offsets": [
+        10149689
+      ]
+    },
+    {
+      "key": "automations.noResults",
+      "source": "\"No \",V0.emptyMessagePlural,\" match \\u201c\",\nJ,\"\\u201d.\"",
+      "offsets": [
+        10147680
+      ],
+      "format": {
+        "items": "V0.emptyMessagePlural",
+        "query": "J"
+      }
+    },
+    {
+      "key": "notice.automationCreated",
+      "source": "`Created automation \"${ca.trim()}\".`",
+      "offsets": [
+        10132103
+      ],
+      "format": {
+        "name": "ca.trim()"
+      }
+    },
+    {
+      "key": "notice.automationCreateFailed",
+      "source": "Failed to create automation.",
+      "offsets": [
+        10132230
+      ]
+    },
+    {
+      "key": "notice.allCredentialsRefreshed",
+      "source": "Refreshed credentials for all automations.",
+      "offsets": [
+        10145871
+      ]
+    },
+    {
+      "key": "notice.credentialsRefreshFailed",
+      "source": "Failed to refresh credentials",
+      "offsets": [
+        10146024
+      ]
+    },
+    {
+      "key": "notice.automationDeleted",
+      "source": "`Deleted \"${ia}\".`",
+      "offsets": [
+        10146311
+      ],
+      "format": {
+        "name": "ia"
+      }
+    },
+    {
+      "key": "notice.automationDeleteFailed",
+      "source": "`Failed to delete \"${ia}\"`",
+      "offsets": [
+        10146424
+      ],
+      "format": {
+        "name": "ia"
+      }
+    },
+    {
+      "key": "plugins.create",
+      "source": "Create",
+      "offsets": [
+        9301778
+      ]
+    },
+    {
+      "key": "plugins.global",
+      "source": "Global",
+      "offsets": [
+        9301807
+      ]
+    },
+    {
+      "key": "plugins.builtIn",
+      "source": "Built In",
+      "offsets": [
+        9301907
+      ]
+    },
+    {
+      "key": "plugins.workspace",
+      "source": "Workspace",
+      "offsets": [
+        9302161
+      ]
+    },
+    {
+      "source": "a.displayName",
+      "offsets": [
+        5475045
+      ],
+      "display": {
+        "Gemini Models": "quota.gemini",
+        "Claude and GPT models": "quota.claudeAndGpt"
+      }
+    },
+    {
+      "source": "d.displayName",
+      "offsets": [
+        5475654
+      ],
+      "display": {
+        "Weekly Limit Remaining": "quota.weeklyRemaining",
+        "Five Hour Limit Remaining": "quota.fiveHourRemaining"
+      }
+    },
+    {
+      "source": "c",
+      "offsets": [
+        5474427
+      ],
+      "quotaStatus": {
+        "used": "quota.used",
+        "weekly": "quota.weekly",
+        "5-hour": "quota.fiveHour"
+      }
+    },
+    {
+      "source": "m",
+      "offsets": [
+        5478049
+      ],
+      "display": {
+        "You can upgrade to a Google AI Ultra plan to receive higher rate limits.": "quota.ultraPlan"
+      }
+    },
+    {
+      "key": "context.pin",
+      "source": "Pin",
+      "offsets": [
+        9745049
+      ]
+    },
+    {
+      "key": "context.unpin",
+      "source": "Unpin",
+      "offsets": [
+        9745041
+      ]
+    },
+    {
+      "key": "context.openCider",
+      "source": "Open in Cider",
+      "offsets": [
+        9745304
+      ]
+    },
+    {
+      "key": "context.copyItemName",
+      "source": "`Copy ${A.capitalized} Name`",
+      "offsets": [
+        9745125
+      ],
+      "format": {
+        "item": {
+          "source": "A.capitalized",
+          "display": {
+            "Project": "context.typeProject",
+            "Workspace": "context.typeWorkspace",
+            "Worktree": "context.typeWorktree"
+          }
+        }
+      }
+    },
+    {
+      "key": "context.itemSettings",
+      "source": "`${A.capitalized} Settings`",
+      "offsets": [
+        9745229
+      ],
+      "format": {
+        "item": {
+          "source": "A.capitalized",
+          "display": {
+            "Project": "context.typeProject",
+            "Workspace": "context.typeWorkspace",
+            "Worktree": "context.typeWorktree"
+          }
+        }
+      }
+    },
+    {
+      "source": "A.capitalized",
+      "offsets": [
+        9745058
+      ],
+      "display": {
+        "Project": "context.typeProject",
+        "Workspace": "context.typeWorkspace",
+        "Worktree": "context.typeWorktree"
+      }
+    },
+    {
+      "key": "context.environment",
+      "source": "Environment",
+      "offsets": [
+        9661023,
+        9664132
+      ]
+    },
+    {
+      "key": "context.status",
+      "source": "Status",
+      "offsets": [
+        9661044
+      ]
+    },
+    {
+      "key": "context.none",
+      "source": "None",
+      "offsets": [
+        9661058
+      ]
+    },
+    {
+      "key": "context.sortWorkspaces",
+      "source": "Sort Workspaces",
+      "offsets": [
+        9661146
+      ]
+    },
+    {
+      "key": "context.sortProjects",
+      "source": "Sort Projects",
+      "offsets": [
+        9661164
+      ]
+    },
+    {
+      "key": "context.displayOptions",
+      "source": "Display Options",
+      "offsets": [
+        9661307
+      ]
+    },
+    {
+      "key": "context.groupBy",
+      "source": "Group By",
+      "offsets": [
+        9661533,
+        9661635
+      ]
+    },
+    {
+      "key": "context.sortConversations",
+      "source": "Sort Conversations",
+      "offsets": [
+        9661944,
+        9662056
+      ]
+    },
+    {
+      "key": "context.filter",
+      "source": "Filter",
+      "offsets": [
+        9663333,
+        9663439
+      ]
+    },
+    {
+      "key": "context.automations",
+      "source": "Automations",
+      "offsets": [
+        9663843
+      ]
+    },
+    {
+      "key": "context.plugins",
+      "source": "Plugins",
+      "offsets": [
+        9664011
+      ]
+    },
+    {
+      "key": "context.display",
+      "source": "Display",
+      "offsets": [
+        9664476,
+        9664577
+      ]
+    },
+    {
+      "key": "context.subtitles",
+      "source": "Subtitles",
+      "offsets": [
+        9664709
+      ]
+    },
+    {
+      "key": "context.workspace",
+      "source": "Workspace",
+      "offsets": [
+        9660319
+      ]
+    },
+    {
+      "key": "context.project",
+      "source": "Project",
+      "offsets": [
+        9660354
+      ]
+    },
+    {
+      "key": "context.workspaceWorktree",
+      "source": "Workspace + Worktree",
+      "offsets": [
+        9660296
+      ]
+    },
+    {
+      "key": "context.projectWorktree",
+      "source": "Project + Worktree",
+      "offsets": [
+        9660333
+      ]
+    },
+    {
+      "key": "context.sortBy",
+      "source": "Sort By",
+      "offsets": [
+        9675350,
+        9676370
+      ]
+    },
+    {
+      "key": "context.manualOrder",
+      "source": "Manual Order",
+      "offsets": [
+        9675448,
+        9676585
+      ]
+    },
+    {
+      "key": "dialog.confirmProjectDelete",
+      "source": "Are you sure you want to delete the ",
+      "offsets": [
+        5814146
+      ]
+    },
+    {
+      "key": "dialog.confirmDeleteEnd",
+      "source": "?",
+      "offsets": [
+        5814234
+      ]
+    },
+    {
+      "key": "dialog.projectDeletePermanently",
+      "source": "This will permanently delete ",
+      "offsets": [
+        5814324
+      ]
+    },
+    {
+      "key": "dialog.projectDeleteWithin",
+      "source": "within it.",
+      "offsets": [
+        5814393
+      ]
+    },
+    {
+      "key": "dialog.cancel",
+      "source": "Cancel",
+      "offsets": [
+        5814527
+      ]
+    },
+    {
+      "key": "dialog.delete",
+      "source": "Delete",
+      "offsets": [
+        5814625
+      ]
+    },
+    {
+      "key": "dialog.deleteProject",
+      "source": "`Delete ${h.capitalized}`",
+      "offsets": [
+        5813977
+      ],
+      "format": {
+        "item": {
+          "source": "h.capitalized",
+          "display": {
+            "Project": "context.typeProject",
+            "Workspace": "context.typeWorkspace"
+          }
+        }
+      }
+    },
+    {
+      "source": "h.lowercase",
+      "offsets": [
+        5814185
+      ],
+      "display": {
+        "project": "context.typeProject",
+        "workspace": "context.typeWorkspace"
+      }
+    },
+    {
+      "key": "automations.next",
+      "source": "Next",
+      "offsets": [
+        10144100
+      ]
+    },
+    {
+      "key": "automations.createAutomation",
+      "source": "Create automation",
+      "offsets": [
+        10144080
+      ]
+    },
+    {
+      "key": "automations.featureUnavailable",
+      "source": "Sidecar feature is not available.",
+      "offsets": [
+        10147529
+      ]
+    },
+    {
+      "key": "automations.search",
+      "source": "Search",
+      "offsets": [
+        10149970
+      ]
+    },
+    {
+      "key": "automations.addLabel",
+      "source": "`Add ${V0.emptyMessageSingular}`",
+      "offsets": [
+        10149543
+      ],
+      "format": {
+        "item": "V0.emptyMessageSingular"
+      }
+    },
+    {
+      "key": "plugin.clearCategory",
+      "source": "Clear category",
+      "offsets": [
+        9385740
+      ]
+    },
+    {
+      "key": "shell.iconNewConversation",
+      "source": "New Conversation",
+      "offsets": [
+        9949765
+      ]
+    },
+    {
+      "key": "shell.searchConversations",
+      "source": "Search Conversations",
+      "offsets": [
+        9950837,
+        9950970
+      ]
+    },
+    {
+      "key": "shell.goBack",
+      "source": "Go Back",
+      "offsets": [
+        9391091,
+        9391246
+      ]
+    },
+    {
+      "key": "shell.goForward",
+      "source": "Go Forward",
+      "offsets": [
+        9391415,
+        9391573
+      ]
+    },
+    {
+      "key": "shell.connectSshHost",
+      "source": "\"Connect to SSH Host\\u2026\"",
+      "offsets": [
+        8878163
+      ],
+      "spelling": true
+    },
+    {
+      "key": "shell.sshHost",
+      "source": "\"SSH Host\\u2026\"",
+      "offsets": [
+        8882594
+      ],
+      "spelling": true
+    },
+    {
+      "key": "context.lastUpdated",
+      "source": "Last Updated",
+      "offsets": [
+        9659857
+      ]
+    },
+    {
+      "key": "context.lastPrompt",
+      "source": "Last Prompt",
+      "offsets": [
+        9659889
+      ]
+    },
+    {
+      "key": "context.customOrder",
+      "source": "Custom Order",
+      "offsets": [
+        9659910
+      ]
+    },
+    {
+      "key": "context.manualOrder",
+      "source": "Manual Order",
+      "offsets": [
+        9659945
+      ]
+    },
+    {
+      "key": "context.lastUpdated",
+      "source": "Last Updated",
+      "offsets": [
+        9673489
+      ]
+    },
+    {
+      "key": "context.lastPrompt",
+      "source": "Last Prompt",
+      "offsets": [
+        9673537
+      ]
+    },
+    {
+      "key": "context.customOrder",
+      "source": "Custom Order",
+      "offsets": [
+        9673574
+      ]
+    },
+    {
+      "key": "context.decorations",
+      "source": "Decorations",
+      "offsets": [
+        9664968
+      ]
+    },
+    {
+      "key": "context.autoPin",
+      "source": "Auto Pin",
+      "offsets": [
+        9665167
+      ]
+    },
+    {
+      "key": "context.archivedOnly",
+      "source": "Archived Only",
+      "offsets": [
+        9665301
+      ]
+    },
+    {
+      "key": "context.workspaceGroup",
+      "source": "Workspace",
+      "offsets": [
+        9660980
+      ]
+    },
+    {
+      "key": "context.projectGroup",
+      "source": "Project",
+      "offsets": [
+        9660992
+      ]
+    },
+    {
+      "key": "context.repoGroup",
+      "source": "Repo",
+      "offsets": [
+        9661007
+      ]
+    },
+    {
+      "key": "automations.name",
+      "source": "Name",
+      "offsets": [
+        10126383
+      ]
+    },
+    {
+      "key": "automations.prompt",
+      "source": "Prompt",
+      "offsets": [
+        10127027
+      ]
+    },
+    {
+      "key": "automations.enterPrompt",
+      "source": "Enter a prompt for the agent to run...",
+      "offsets": [
+        10127050
+      ]
+    },
+    {
+      "key": "automations.stepsLabel",
+      "source": "Steps",
+      "offsets": [
+        10138993
+      ]
+    },
+    {
+      "key": "shell.newInWorkspace",
+      "source": "New Conversation in Workspace",
+      "offsets": [
+        9759861,
+        9760310
+      ]
+    },
+    {
+      "key": "shell.newInProject",
+      "source": "New Conversation in Project",
+      "offsets": [
+        9759893,
+        9760342
+      ]
+    },
+    {
+      "key": "shell.emptyConversation",
+      "source": "No conversations yet",
+      "offsets": [
+        6622276
+      ]
+    },
+    {
+      "key": "shell.seeAllCount",
+      "source": "See all (",
+      "offsets": [
+        9961545
+      ]
+    },
+    {
+      "key": "context.comment",
+      "source": "Comment",
+      "offsets": [
+        5077426
+      ]
+    },
+    {
+      "key": "context.quote",
+      "source": "Quote",
+      "offsets": [
+        5077629
+      ]
+    },
+    {
+      "key": "context.permanentDelete",
+      "source": "Delete Permanently",
+      "offsets": [
+        8852418
+      ]
+    },
+    {
+      "key": "notice.copy",
+      "source": "Copied to clipboard",
+      "offsets": [
+        5127926
+      ]
+    },
+    {
+      "key": "notice.copy",
+      "source": "Copied to clipboard",
+      "offsets": [
+        8146322
+      ]
+    },
+    {
+      "key": "notice.copy",
+      "source": "Copied to clipboard",
+      "offsets": [
+        8191138
+      ]
+    },
+    {
+      "key": "notice.copy",
+      "source": "Copied to clipboard",
+      "offsets": [
+        8349268
+      ]
+    },
+    {
+      "key": "notice.copy",
+      "source": "Copied to clipboard",
+      "offsets": [
+        9324745
+      ]
+    },
+    {
+      "key": "context.revealExplorer",
+      "source": "Show in File Explorer",
+      "offsets": [
+        2185090,
+        2185170
+      ]
+    },
+    {
+      "key": "context.readAll",
+      "source": "Mark All as Read",
+      "offsets": [
+        9659702
+      ]
+    },
+    {
+      "key": "context.readAll",
+      "source": "Mark All as Read",
+      "offsets": [
+        9682747
+      ]
+    },
+    {
+      "key": "composer.subagentMessage",
+      "source": "Message subagent, @ to mention",
+      "offsets": [
+        9164854
+      ]
+    },
+    {
+      "source": "b?.inputPlaceholder",
+      "offsets": [
+        9164912
+      ],
+      "display": {
+        "Ask anything": "composer.ask",
+        "Ask anything, @ to mention": "sidebar.composer",
+        "Ask anything, @ to mention, / for actions": "composer.askWithActions"
+      }
+    },
+    {
+      "key": "shell.searchEverything",
+      "source": "Search conversations, commands, and code...",
+      "offsets": [
+        7387840
+      ]
+    },
+    {
+      "key": "shell.searchCategory",
+      "source": "Select category to search...",
+      "offsets": [
+        7387886
+      ]
+    },
+    {
+      "key": "shell.searchConversationsPlaceholder",
+      "source": "Search conversations...",
+      "offsets": [
+        9961013
+      ]
+    }
+  ]
+}

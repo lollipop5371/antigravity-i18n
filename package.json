@@ -1,0 +1,11 @@
+{
+  "name": "antigravity-i18n",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Antigravity 桌面版多语言启动器",
+  "engines": { "node": ">=22.4.0" },
+  "os": ["win32"],
+  "bin": { "antigravity-i18n": "./src/cli.js" },
+  "scripts": { "test": "node --test", "start": "node src/cli.js" }
+}
